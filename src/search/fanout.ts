@@ -32,6 +32,7 @@ export function dedupeSearchGroups(groups: readonly SearchGroup[]): SearchGroup[
 export async function executeSearchPlan(
   plan: SearchPlan,
   provider: SearchProvider,
+  signal?: AbortSignal,
 ): Promise<SearchGroup[]> {
   const queries = plan.slice(0, MAX_FANOUT);
   if (queries.length === 0) return [];
@@ -43,6 +44,7 @@ export async function executeSearchPlan(
       provider.search(entry.query, {
         mode: entry.mode,
         ...(entry.since ? { since: entry.since } : {}),
+        ...(signal ? { signal } : {}),
       }),
     ),
   );

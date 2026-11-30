@@ -169,7 +169,9 @@ async function planTurn(
     });
 
     try {
-      groups = dedupeSearchGroups(await executeSearchPlan(queries, searchProvider));
+      groups = dedupeSearchGroups(
+        await executeSearchPlan(queries, searchProvider, stream.signal),
+      );
       if (stream.closed) return;
       stream.send({ type: 'search_results', data: groups });
     } catch (error) {

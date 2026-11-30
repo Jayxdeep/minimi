@@ -2,6 +2,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { executeSearchPlan, dedupeSearchGroups, MAX_FANOUT } from '../src/search/fanout';
 import { STUB_RESULT, TavilyProvider } from '../src/search/tavily';
 import type { SearchPlan, SearchProvider } from '../src/search/types';
+import { SourceSchema } from '../src/types';
 
 function jsonResponse(payload: unknown, status = 200): Response {
   return new Response(JSON.stringify(payload), {
@@ -39,6 +40,7 @@ describe('TavilyProvider', () => {
             published_date: '2026-11-18',
           },
           { title: 'no url', content: 'dropped' },
+          { title: 'unsafe', url: 'javascript:alert(1)', content: 'dropped' },
         ],
       }),
     );
@@ -107,6 +109,26 @@ describe('TavilyProvider', () => {
     expect(body.start_date).toBeUndefined();
   });
 
+  it('combines the caller signal with its timeout', async () => {
+    const controller = new AbortController();
+    let captured: AbortSignal | undefined;
+
+    const fetchImpl = vi.fn(async (_url: unknown, init?: RequestInit) => {
+      captured = init?.signal ?? undefined;
+      controller.abort();
+      return jsonResponse({ results: [] });
+    });
+
+    const provider = new TavilyProvider({
+      apiKey: 'tvly-test',
+      fetchImpl: fetchImpl as unknown as typeof fetch,
+    });
+
+    await provider.search('q', { mode: 'quick', signal: controller.signal });
+
+    expect(captured?.aborted).toBe(true);
+  });
+
   it('throws on a non-2xx response', async () => {
     const provider = new TavilyProvider({
       apiKey: 'tvly-test',
@@ -168,6 +190,23 @@ describe('dedupeSearchGroups', () => {
       { query: 'a', results: [{ url: 'https://a.com', title: 'A', snippet: '' }] },
     ];
     expect(dedupeSearchGroups(groups)).toEqual(groups);
+  });
+});
+
+describe('SourceSchema', () => {
+  it('accepts only http(s) URLs at the database boundary', () => {
+    expect(
+      SourceSchema.safeParse({ url: 'https://example.com/a', title: 'ok' })
+        .success,
+    ).toBe(true);
+
+    for (const url of [
+      'javascript:alert(1)',
+      'file:///etc/passwd',
+      'data:text/html,x',
+    ]) {
+      expect(SourceSchema.safeParse({ url, title: 'bad' }).success).toBe(false);
+    }
   });
 });
 
@@ -272,5 +311,29 @@ describe('executeSearchPlan', () => {
       { query: 'a', mode: 'news', since: '2026-11-10' },
       { query: 'b', mode: 'deep' },
     ]);
+  });
+
+  it('forwards the disconnect signal to every query', async () => {
+    const controller = new AbortController();
+    const signals: Array<AbortSignal | undefined> = [];
+
+    const provider: SearchProvider = {
+      async search(_query, opts) {
+        signals.push(opts.signal);
+        return [];
+      },
+    };
+
+    await executeSearchPlan(
+      [
+        { query: 'a', mode: 'quick' },
+        { query: 'b', mode: 'news' },
+      ],
+      provider,
+      controller.signal,
+    );
+
+    expect(signals).toHaveLength(2);
+    expect(signals.every((signal) => signal === controller.signal)).toBe(true);
   });
 });

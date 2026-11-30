@@ -18,6 +18,8 @@ export interface SearchOptions {
   mode: SearchMode;
   /** Inclusive lower bound, YYYY-MM-DD. */
   since?: string;
+  /** Aborted when the client disconnects or the turn is cancelled. */
+  signal?: AbortSignal;
 }
 
 export interface SearchProvider {

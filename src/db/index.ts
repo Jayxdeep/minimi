@@ -252,6 +252,8 @@ export function createDb(dbPath: string): Db {
   const raw = new Sqlite(dbPath);
   raw.pragma('journal_mode = WAL');
   raw.pragma('foreign_keys = ON');
+  // Writers queue briefly instead of throwing SQLITE_BUSY on overlap.
+  raw.pragma('busy_timeout = 5000');
 
   const db: Db = {
     raw,

@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import type { SearchGroup } from './search/types';
+import { isHttpUrl } from './url';
 
 /* -------------------------------------------------------------------------- */
 /* Persistence-shape types                                                     */
@@ -45,7 +46,9 @@ export type ClaimInput = z.input<typeof ClaimSchema>;
  * so a future turn can tell "the page changed" without trusting a publish date.
  */
 export const SourceSchema = z.object({
-  url: z.string().url(),
+  url: z
+    .string()
+    .refine(isHttpUrl, 'Source URLs must use http: or https:'),
   title: z.string(),
   published_date: z.string().nullable().default(null),
   retrieved_at: z.string().default(() => new Date().toISOString()),

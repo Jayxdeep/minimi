@@ -21,6 +21,10 @@ function columns(table: string): string[] {
 }
 
 describe('migrations', () => {
+  it('waits on write locks instead of failing immediately', () => {
+    expect(db.raw.pragma('busy_timeout', { simple: true })).toBe(5000);
+  });
+
   it('is idempotent', () => {
     expect(() => db.migrate()).not.toThrow();
 
@@ -262,6 +266,26 @@ describe('snapshots', () => {
         sources: [],
       }),
     ).toThrow();
+  });
+
+  it('rejects non-http source URLs before they reach a prompt', () => {
+    const message = db.insertMessage({
+      sessionId: 's1',
+      role: 'assistant',
+      content: 'unsafe source',
+    });
+
+    for (const url of ['javascript:alert(1)', 'file:///etc/passwd', 'data:text/html,x']) {
+      expect(() =>
+        db.insertSnapshot({
+          messageId: message.id,
+          label: 'unsafe',
+          entities: [],
+          claims: [],
+          sources: [{ url, title: 'unsafe', retrieved_at: '2025-11-18T10:00:00.000Z' }],
+        }),
+      ).toThrow();
+    }
   });
 });
 

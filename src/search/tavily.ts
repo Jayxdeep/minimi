@@ -1,4 +1,5 @@
 import { DATE_ONLY } from '../time';
+import { isHttpUrl } from '../url';
 import type {
   SearchOptions,
   SearchProvider,
@@ -45,7 +46,7 @@ export const STUB_RESULT: SearchResult = {
 };
 
 function toResult(item: TavilyItem): SearchResult | null {
-  if (typeof item.url !== 'string' || item.url.length === 0) return null;
+  if (!isHttpUrl(item.url)) return null;
 
   const result: SearchResult = {
     url: item.url,
@@ -105,7 +106,9 @@ export class TavilyProvider implements SearchProvider {
         Authorization: `Bearer ${this.apiKey}`,
       },
       body: JSON.stringify(body),
-      signal: AbortSignal.timeout(this.timeoutMs),
+      signal: opts.signal
+        ? AbortSignal.any([opts.signal, AbortSignal.timeout(this.timeoutMs)])
+        : AbortSignal.timeout(this.timeoutMs),
     });
 
     if (!response.ok) {
