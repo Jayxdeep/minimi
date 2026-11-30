@@ -47,14 +47,35 @@ browser. If it is missing or invalid, the answer text is still kept as a plain e
 no snapshot, and the stream ends with `done`; only a genuinely broken stream ends with
 `error`.
 
+## Quickstart Demo
+
+The three canonical queries need prior memory: the Nov 19 CRM shortlist and the Nov 3
+Postgres comparison. Seed the local database before opening the UI:
+
+```bash
+npm run seed:demo     # writes to DB_PATH (default ./data/agent.db)
+npm run dev
+```
+
+The seed is idempotent. It replaces a dedicated `demo-session` and leaves your other
+conversations alone. Seeding needs no API keys; answering the queries does.
+
+Then ask:
+
+1. *“On Monday we shortlisted 5 CRM tools for a 20-person sales team. Has any of them changed pricing or shipped something big since?”*
+2. *“What did I ask you on 3 November? Is your answer still correct today?”*
+3. *“Last Tuesday I asked you about Postgres hosting. Has any pricing changed since then?”*
+
 ## Scripts
 
 | Command             | What it does                                      |
 | ------------------- | ------------------------------------------------- |
 | `npm run dev`       | `tsx watch` server on `PORT` (default 3000)        |
 | `npm start`         | same server, no watch                              |
-| `npm test`          | Vitest suite (30 tests, no network)                |
+| `npm test`          | Vitest suite, 168 tests, no network                |
 | `npm run typecheck` | `tsc --noEmit`, strict                             |
+| `npm run seed:demo` | seed the local DB with the canonical demo memory   |
+| `npm run eval`      | live canonical-query run (needs both API keys)     |
 
 ## Environment
 
@@ -157,6 +178,9 @@ public/
     markdown.js    small safe renderer (parsers unit-tested)
     url.js         http(s)-only URL helpers
     session.js     session id persistence
+scripts/
+  eval.ts        live canonical-query runner (npm run eval)
+  seed-demo.ts   seeds the local DB for the browser demo
 tests/             168 tests, all offline
 data/              SQLite lives here (gitignored)
 ```
@@ -192,6 +216,9 @@ It seeds the Nov 19 CRM shortlist and the Nov 3 Postgres comparison, injects
 `2026-11-26T12:00:00.000Z` as the clock so the relative dates resolve to those snapshots,
 runs the three canonical queries through the real planner, Tavily and synthesizer, and
 writes `*.md`, `events.jsonl` and `run.json` to `evals/runs/<timestamp>/`.
+
+`npm run eval` uses an **in-memory** database; it never writes to `data/agent.db`. For a
+seeded browser demo, use `npm run seed:demo` instead (see Quickstart Demo).
 
 Latest run: [`2026-11-30T09-28-58-619Z`](evals/runs/2026-11-30T09-28-58-619Z) — 3/3 turns
 completed, no errors, 7.6–9.7 s per turn, one snapshot written per turn.

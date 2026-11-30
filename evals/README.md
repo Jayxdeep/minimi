@@ -19,3 +19,7 @@ Every run writes:
 
 No API keys are written to these files. Runs are evidence, not test fixtures;
 `npm test` stays offline and deterministic.
+
+`npm run eval` never touches the app's database: it uses `createDb(':memory:')`.
+To put the same canonical memory into the live app for a browser demo, run
+`npm run seed:demo` instead.
