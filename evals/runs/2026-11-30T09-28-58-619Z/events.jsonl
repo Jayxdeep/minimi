@@ -1,0 +1,1070 @@
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"status","text":"planning…"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"plan","plan":{"intent":"change","now_iso":"2026-11-26T12:00:00.000Z","temporal_refs":[{"expression":"Monday","resolved_range":["2026-11-23T00:00:00.000Z","2026-11-23T23:59:59.999Z"]},{"expression":"since","resolved_range":["2026-11-19T09:12:04.000Z","2026-11-26T12:00:00.000Z"]}],"memory":{"window":["2026-11-19T09:12:04.000Z","2026-11-26T12:00:00.000Z"],"keywords":["crm","hubspot","pipedrive","zoho","freshsales","salesforce"]},"search_plan":[{"query":"HubSpot Sales Hub pricing changes November 2026","mode":"news","since":"2026-11-19"},{"query":"Pipedrive pricing update new feature launch November 2026","mode":"news","since":"2026-11-19"},{"query":"Zoho CRM pricing change announcement November 2026","mode":"news","since":"2026-11-19"},{"query":"Freshsales pricing update product launch November 2026","mode":"news","since":"2026-11-19"},{"query":"Salesforce Starter pricing change announcement November 2026","mode":"news","since":"2026-11-19"}],"verify_snapshot_ids":["snap_eval_crm_nov19"]}}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"searching","queries":["HubSpot Sales Hub pricing changes November 2026","Pipedrive pricing update new feature launch November 2026","Zoho CRM pricing change announcement November 2026","Freshsales pricing update product launch November 2026","Salesforce Starter pricing change announcement November 2026"]}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"search_results","data":[{"query":"HubSpot Sales Hub pricing changes November 2026","results":[{"url":"https://tavily.com/knowledge/company/7hyujTAby2IJ","title":"HubSpot","snippet":"# HubSpot\nID: 7hyujTAby2IJ\nWebsite: www.hubspot.com\nLegal name: HubSpot, Inc.\nHeadquarters: Cambridge, Massachusetts, United States\nLinkedIn: www.linkedin.com/company/hubspot · 1,749,448 followers\nIndustry: Software Development\nCompany type: Public Company\nFounded: 2006\nBusiness model: B2B\nSaaS: yes\nSocial profiles: www.facebook.com/hubspot, www.twitter.com/hubspot, www.crunchbase.com/organization/hubspot, www.instagram.com/hubspot, www.youtube.com/@hubspotmarketing, www.youtube.com/user/hubspot [...] - Q1, 2026: revenue 881.00M gross profit 735.30M EBIT 27.94M net income 32.55M EPS 0.6200000047683716 USD\n- FY, 2025: revenue 3.13B gross profit 2.62B EBIT 7.38M net income 45.91M EPS 0.8600000143051147 USD\n- FY, 2025: revenue 3.13B gross profit 2.62B EBIT 7.38M net income 45.91M EPS 0.8600000143051147 USD\n- Q3, 2025: revenue 809.52M gross profit 676.00M EBIT 11.23M net income 16.54M EPS 0.3100000023841858 USD [...] ## Products and services\nBusiness areas: Customer Relationship Management, Marketing Automation, Sales Enablement Software, Customer Service Software, Website Management Software, Artificial Intelligence Agents"}]},{"query":"Pipedrive pricing update new feature launch November 2026","results":[{"url":"https://macaubusiness.com/esimx-launches-self-service-platform-for-travel-esim-resellers/","title":"eSIMX Launches Self-Service Platform For Travel eSIM Resellers - Macau Business","snippet":"# eSIMX Launches Self-Service Platform For Travel eSIM Resellers. *eSIMX has launched a self-service platform letting travel eSIM resellers create accounts, view published pricing tiers and purchase eSIMs online through a web console or API.*. El Segundo, California, November 27, 2026 — eSIMX has launched a self-service platform that lets travel eSIM resellers create an account, review published pricing tiers and purchase eSIMs online, effective November 23, 2026. New accounts on the platform start at the Starter tier, and the public pricing page lists each account tier along with the qualification thresholds tied to it. Resellers operating their own website or app can perform the same functions through an API, with account-tier pricing applying consistently across both the console and the API. “Resellers can sign up online, review plan prices and manage purchases in the console, or connect those steps to their own website or app through the API,” said Lila Bennett of eSIMX.","publishedDate":"Fri, 27 Nov 2026 14:48:44 GMT"},{"url":"https://www.usatoday.com/press-release/story/61037/esimx-launches-self-service-platform-for-travel-esim-resellers/","title":"eSIMX Launches Self-Service Platform For Travel eSIM Resellers - USA Today","snippet":"# eSIMX Launches Self-Service Platform For Travel eSIM Resellers. *eSIMX has launched a self-service platform letting travel eSIM resellers create accounts, view published pricing tiers and purchase eSIMs online through a web console or API.*. El Segundo, California, November 27, 2026 — eSIMX has launched a self-service platform that lets travel eSIM resellers create an account, review published pricing tiers and purchase eSIMs online, effective November 23, 2026. New accounts on the platform start at the Starter tier, and the public pricing page lists each account tier along with the qualification thresholds tied to it. Resellers operating their own website or app can perform the same functions through an API, with account-tier pricing applying consistently across both the console and the API. Registration for new accounts is handled through the Create account page. “Resellers can sign up online, review plan prices and manage purchases in the console, or connect those steps to their own website or app through the API,” said Lila Bennett of eSIMX.","publishedDate":"Fri, 27 Nov 2026 16:19:10 GMT"},{"url":"https://www.ad-hoc-news.de/boerse/news/marktberichte/chainlink-price-november-17-update-cites-usd-37-038-trillion-enabled/70542567","title":"Chainlink price: November 17 update cites USD 37.038 trillion enabled - ad-hoc-news.de","snippet":"Sie befinden sich hier: Startseite > Börse > Marktberichte > Chainlink price: November 17 update cites USD 37.038 ... # Chainlink price: November 17 update cites USD 37.038 trillion enabled. The November 17 Chainlink update cited USD 37.038 trillion in transaction value enabled. * Chainlink's website showed USD 37.038 trillion in transaction value enabled in an update dated November 17, 2026. * Chainlink 24/7 launched on October 29 with Aave as its official launch partner for continuous pricing of tokenized real-world assets. * Charles Schwab added LINK to its spot crypto offering on November 9, although the service is limited to eligible US clients and carries a 75-basis-point trading fee. A November 17, 2026 update on Chainlink's official website cited USD 37.038 trillion in transaction value enabled by its oracle infrastructure. On October 29, Chainlink introduced Chainlink 24/7, a service designed to provide continuous market data for tokenized equities, commodities and other real-world assets.","publishedDate":"Sat, 21 Nov 2026 12:02:21 GMT"},{"url":"https://www.autospies.com/news/index.aspx?submissionid=132802","title":"WATCH! You Think GTA 6 Looks Cool? Check Out The New Tesla Self-Driving V15 Interface! - AutoSpies.com","snippet":"Image 1: Login with FacebookImage 2: Follow us on TwitterImage 3: Follow us on Pinterest. The company announced the update on November 21, 2026, with early access beginning immediately and a wider release planned for December alongside the 2026 Holiday Update, according to Elon Musk. Tesla claims a 25x improvement in the critical intervention rate, credited to an upgraded vision encoder shared across FSD, Robotaxi, and Optimus. Other improvements target longstanding weaknesses: better detection of road signs, small animals, debris, chains, potholes, and standing water; more natural speed handling across driver profiles, school zones, speed limits, and bad weather; fleet-learned navigation at the start and end of trips (expanding later); personalized parking suggestions with multiple map options; improved driver monitoring (including with hats and sunglasses, with reduced strictness at higher speeds); speed-camera slowdowns; and new Bike Rack Mode that enables FSD with hitch accessories (though it disables reversing and related features).","publishedDate":"Sat, 21 Nov 2026 22:56:38 GMT"},{"url":"https://www.fintechfutures.com/fintech/fintech-futures-top-five-news-stories-of-the-week-27-november-2026","title":"Top five news stories of the week – 27 November - FinTech Futures","snippet":"# FinTech Futures: Top five news stories of the week – 27 November 2026. FinTech Futures recaps five of the top fintech news stories from the week up to 27 November 2026. Here's our pick of five of the top news stories from the world of fintech this week, with a line-up featuring Adyen, Tamara, Payhawk, Investec, Shoprite, and more. The transaction will see TPG Capital acquire a majority stake in Bill at $63.25 per share, while Corpay will invest $1.1 billion for around a one-third equity stake, with the option to increase to 100% in 2030. ## Adyen co-founder Pieter van der Does to retire at the end of 2026. Adyen has announced that co-founder and co-CEO Pieter Van der Does plans to retire from the Amsterdam-listed company on 31 December 2026. November 2026: Top five fintech partnership stories of the month. November 2026: Top five fintech funding stories of the month.","publishedDate":"Fri, 27 Nov 2026 13:33:03 GMT"}]},{"query":"Zoho CRM pricing change announcement November 2026","results":[{"url":"https://tavily.com/knowledge/company/mcn75dwExaih","title":"Zoho","snippet":"# Zoho\nID: mcn75dwExaih\nWebsite: www.zoho.com\nLegal name: Zoho Corporation Pvt. Ltd.\nHeadquarters: Chennai, Tamil Nadu, India\nLinkedIn: www.linkedin.com/company/zoho · 2,843,710 followers\nIndustry: Software Development\nCompany type: Privately Held\nBusiness model: B2B\nSaaS: yes\nSocial profiles: www.facebook.com/zoho, www.twitter.com/zoho, www.crunchbase.com/organization/zoho, www.instagram.com/zoho, www.youtube.com/@zoho\nEmail: sales@zohocorp.com\nPhone: 91-44-69656070, +91 6 965 6070 [...] ## Products and services\nBusiness areas: Business Management Software, Customer Relationship Management, Accounting and Finance Software, Human Resources Software, Sales and Marketing Software\nProducts: CRM Platform, Business Email Service, Custom App Builder, Accounting Software, Customer Service Software, Recruitment Software, Sales Automation Tools, Marketing Automation Tools, Finance Management Tools [...] Description: Zoho is a cloud software suite for businesses that covers end-to-end business needs, from sales and marketing to finance, HR, and beyond."},{"url":"https://cxtoday.com/the-crm-data-gap-that-could-hold-back-enterprise-ai","title":"Can Businesses Close the CRM Data Gap Before AI Scales? — CX Today","snippet":"The announcement points to a broader question for CRM buyers around how much customer intelligence should sit within the CRM platform and how much should remain accessible across the wider enterprise data environment.\n\nAs AI assistants become another route into business systems, the ability to maintain consistent permissions, governance and customer context across those environments will become increasingly important.\n\nMore on Microsoft Ignite 2026 [...] These developments indicate that the next challenge for enterprise AI may lie in the customer data infrastructure behind it. Businesses need to connect information held across different platforms and make that context available wherever AI is expected to make decisions or take action.\n\n## Microsoft and Salesforce Connect CRM Data With Enterprise AI\n\nOne of the week's biggest announcements came from Microsoft and Salesforce, which unveiled Copilotforce at Microsoft Ignite on November 17. [...] In a November 17 technical update, Informatica outlined how its headless architecture exposes data management capabilities through Model Context Protocol (MCP) servers, allowing agents in Microsoft Copilot Studio and Microsoft Foundry to access governed enterprise information.\n\nThe capabilities include data discovery and catalog metadata, data quality, master data management, integration and data provisioning.","publishedDate":"Tue, 24 Nov 2026 09:01:00 GMT"}]},{"query":"Freshsales pricing update product launch November 2026","results":[{"url":"https://tavily.com/knowledge/company/tZGLjKJo4Wnn","title":"HNP - TaskNavigator for FreshSales","snippet":"# HNP - TaskNavigator for FreshSales\nID: tZGLjKJo4Wnn\nWebsite: www.cristoferslotoroff.com\nHeadquarters: New York City, United States\nLinkedIn: www.linkedin.com/company/hipnopaideia · 4 followers\nIndustry: IT System Custom Software Development\nCompany type: Self-Employed\nBusiness model: B2C\nSaaS: no [...] ## Products and services\nBusiness areas: Public Transit Navigation, Transit Information Applications, Software Development\nProducts: Public Transit Tracking App, Transit Route Planner App, Transit Widget\n\n## Headcount\n- Now: 0 · 0 quarterly · 0 monthly\n\n## Reputation\n- Open roles: 0 [...] SaaS: no\nDescription: Cris Slotoroff is a company that builds apps to make public transit legible. They specialize in music, public transit, public education, soccer, and surfing. They have been building apps to make public transit easier to see, easier to trust, and easier to use."},{"url":"https://tavily.com/knowledge/company/WsSXDx7yIE0y","title":"Testing Freshsales","snippet":"# Testing Freshsales\nID: WsSXDx7yIE0y\nLinkedIn: www.linkedin.com/company/testing-freshsales · 0 followers\nIndustry: IT Services and IT Consulting\nCompany type: Self-Employed\n\n## Headcount\n- Now: 1 · 0 monthly\n\n## Reputation\n- Open roles: 0"},{"url":"https://shattered.io/xenoblade-chronicles-3-switch-2-edition-overview-trailer-4k-60-fps-69-99-nov-26","title":"Xenoblade Chronicles 3 Switch 2 Edition: $69.99, Dec. 3","snippet":"| Shimmer’s role beyond Heroes’ Vault | Unconfirmed | Hands-on previews |\n| Release date | Confirmed, December 3, 2026 | Nintendo’s product page |\n| U.S. price | Confirmed, $69.99 MSRP | Nintendo’s product page | [...] The takeaway: Nintendo has delivered a clear, short, well-defined feature list and a firm price for Xenoblade Chronicles 3 – Nintendo Switch 2 Edition. The rest depends on how the game performs once real players and testers get their hands on it.\n\n## Frequently Asked Questions\n\n### When does Xenoblade Chronicles 3 – Nintendo Switch 2 Edition launch?\n\nNintendo lists a release date of December 3, 2026. The game arrives in both digital and physical versions.\n\n### How much does it cost? [...] | Item | Confirmed detail | Source |\n---\n| Release date | December 3, 2026 | Nintendo |\n| Platform | Nintendo Switch 2 only | Nintendo |\n| Formats | Digital and physical | Nintendo |\n| U.S. price | $69.99 MSRP | Nintendo |\n| TV mode | 4K resolution support | Nintendo |\n| Performance | Improved performance at 60 fps | Nintendo |\n| New mode | Heroes’ Vault, a defensive-battle mode | Nintendo |\n| New Hero | Shimmer | Nintendo |","publishedDate":"Thu, 26 Nov 2026 13:55:50 GMT"}]},{"query":"Salesforce Starter pricing change announcement November 2026","results":[{"url":"https://www.salesforce.com/ap/news/press-releases/2026/11/19/ph-salesforce-and-microsoft-announce-copilotforce-bringing-salesforce-customer-context-and-sales-workflows-to-microsoft-copilot","title":"Salesforce and Microsoft Announce Copilotforce, Bringing Salesforce Customer Context and Sales Workflows to Microsoft Copilot - Salesforce","snippet":"### More information:\n\nPricing and packaging are subject to change. Regional availability and customer access are governed by applicable customer agreements. Customers should base purchasing decisions on capabilities that are commercially available today. [...] MANILA – November 19, 2026 – At Microsoft Ignite, Salesforce and Microsoft announced Copilotforce, a partnership bringing Salesforce to Microsoft’s expansive enterprise productivity ecosystem, alongside new integrations across Microsoft Copilot, Microsoft Teams, and Microsoft Fabric. The collaboration extends Salesforce customer context, AI capabilities, and sales workflows into one of the largest enterprise software environments, bringing Salesforce closer to where employees already work. [...] - Salesforce in Teams: Building on the pilot demonstrated at Dreamforce 2026, the Sales Cloud in Teams app will bring rich business context and real-time insights directly where over 400M active users already chat and collaborate. Sellers will be able to act on those insights with Agentforce Coworker, with updates automatically syncing back to Salesforce, and it brings the same Salesforce permissions and governance coordinating the right Agentforce agents, and turns the chat into action.","publishedDate":"Thu, 19 Nov 2026 00:00:00 GMT"},{"url":"https://tavily.com/knowledge/company/XiMau7KBLqwM","title":"Salesforce","snippet":"# Salesforce\n\nwww.salesforce.com/\nLegal name: Salesforce, Inc.\nAlso known as: salesforce customer success\nIndustry: CRM software\nHeadquarters: San Francisco, California, United States\nLinkedIn: www.linkedin.com/company/salesforce/ · 6,813,101 followers\n\nEmail: datasubjectrequest@salesforce.com\nPhone: 1-800-664-9073, +1 800-420-7332\nSocial profiles: www.facebook.com/salesforce, x.com/salesforce, www.crunchbase.com/organization/salesforce, www.instagram.com/salesforce, www.youtube.com/Salesforce/ [...] Description: Salesforce makes customer relationship management (CRM) software, with a platform that brings together customer data, apps and AI agents to help businesses connect with their customers.\n\nCompany type: Public company\nFounded: 1999\nBusiness model: B2B · SaaS\n\n## Products and services\nKeywords: Agentforce, Data 360, Sales Cloud, Service Cloud, Marketing Cloud and Commerce Cloud, Slack, Tableau, MuleSoft [...] ## Financials\n- Stock: NYSE:CRM · IPO 2004-06-23\n- Annual revenue: 41.52B USD\n- Quarterly results (USD):\n  - Q2 2027: revenue 11.35B\n  - Q1 2027: revenue 11.13B\n  - Q4 2025: revenue 11.20B\n  - Q3 2026: revenue 10.26B"}]}]}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"status","text":"writing the answer…"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":"**"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":"Most"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":"ly"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" couldn"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":"'t"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" verify"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" —"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" one"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" real"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" product"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" announcement"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":","}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" no"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" confirmed"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" pricing"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" changes"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":".**\n\n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":"Against"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" the"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" "}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":"19"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" Nov"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" snapshot"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" ("}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":"Hub"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":"Spot"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" Sales"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" Hub"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" Starter"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" $"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":"20"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":","}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" P"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":"iped"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":"rive"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" Essential"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" $"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":"14"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":","}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" Z"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":"oho"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" CRM"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" Standard"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" $"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":"14"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":","}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" Fresh"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":"sales"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" Growth"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" $"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":"9"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":","}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" Salesforce"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" Starter"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" $"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":"25"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" —"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" all"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" per"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" user"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":"/m"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":"o"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":","}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" as"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" of"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.374Z","event":{"type":"token","text":" "}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"18"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" Nov"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"),"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" here"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"'s"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" what"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" the"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" sources"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" actually"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" show"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":":\n\n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"-"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" **"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"Sales"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"force"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" —"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" shipped"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" something"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" big"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" ("}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"not"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" pricing"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":")."}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"**"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" On"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" "}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"19"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" Nov"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" "}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"202"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"6"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" Salesforce"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" and"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" Microsoft"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" announced"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" \""}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"Cop"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"ilot"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"force"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":",\""}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" bringing"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" Salesforce"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" customer"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" context"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" and"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" sales"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" workflows"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" into"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" Microsoft"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" Cop"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"ilot"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" ["}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"12"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"]."}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" The"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" release"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" explicitly"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" notes"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" pricing"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" and"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" packaging"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" are"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" \""}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"subject"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" to"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" change"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"\""}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" but"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" announces"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" no"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" new"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" price"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" ["}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"12"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"]."}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" So"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":":"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" a"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" notable"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" product"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" move"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":","}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" no"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" pricing"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" change"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" confirmed"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":".\n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"-"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" **"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"Hub"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"Spot"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":","}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" P"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"iped"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"rive"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":","}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" Z"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"oho"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" CRM"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":","}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" Fresh"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"sales"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" —"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" Could"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":"'t"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" verify"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":".**"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" The"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.375Z","event":{"type":"token","text":" results"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" for"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" these"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" are"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" company"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"-profile"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" pages"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" and"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" unrelated"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" items"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" ("}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"an"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" e"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"SIM"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" res"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"eller"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" launch"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":","}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" a"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Chain"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"link"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" price"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" update"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":","}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" a"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Tesla"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" interface"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" story"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":","}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" a"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Fresh"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"sales"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" partner"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" listing"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":")"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" —"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" nothing"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" dated"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" in"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" the"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" "}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"19"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"–"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"26"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Nov"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" window"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" that"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" reports"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" a"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" price"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" change"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" or"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" launch"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" ["}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"1"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"]["}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"7"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"]["}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"9"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"]["}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"10"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"]."}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" A"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" "}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"24"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Nov"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" CX"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Today"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" piece"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" discusses"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" CRM"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" data"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" and"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" AI"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" generally"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" but"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" names"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" no"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" vendor"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" pricing"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" or"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" release"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" ["}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"8"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"].\n\n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"**"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"V"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"erd"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"ict"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" per"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" tool"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":":"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"**\n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"|"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Tool"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" |"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Pricing"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" |"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Sh"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"ipped"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" something"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" big"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" |\n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"|---|---"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"|---"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"|\n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"|"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Hub"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"Spot"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" |"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Could"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"'t"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" verify"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" |"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Could"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"'t"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" verify"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" |\n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"|"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" P"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"iped"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"rive"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" |"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Could"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"'t"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" verify"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" |"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Could"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"'t"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" verify"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" |\n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"|"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Z"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"oho"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" CRM"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" |"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Could"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"'t"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" verify"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" |"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Could"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"'t"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" verify"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" |\n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"|"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Fresh"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"sales"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" |"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Could"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"'t"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" verify"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" |"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Could"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"'t"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" verify"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" |\n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"|"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Salesforce"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" |"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Un"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"changed"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" ("}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"no"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" new"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" price"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" announced"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":")"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" |"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" **"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"Changed"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"**"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" —"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Cop"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"ilot"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"force"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":","}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" "}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"19"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Nov"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" ["}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"12"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"]"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" |\n\n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"Practical"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" read"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":":"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" nothing"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" in"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" this"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" window"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" forces"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" a"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" re"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"-qu"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"ote"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" on"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" the"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" five"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" short"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"listed"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" prices"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":","}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" but"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Salesforce"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"'s"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Cop"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"ilot"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" integration"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" is"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" worth"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" flag"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"ging"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" if"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" Microsoft"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" "}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"365"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" is"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" part"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" of"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" your"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" stack"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"."}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" For"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" the"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" other"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" four"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":","}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" the"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" honest"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" answer"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" is"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" that"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" I"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" found"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" no"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" dated"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" evidence"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" either"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" way"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" —"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" a"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" direct"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" check"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" of"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" each"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" vendor"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":"'s"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" pricing"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" page"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" would"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" settle"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":" it"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"token","text":".\n\n"}}
+{"query":"01-crm","at":"2026-11-30T09:29:08.376Z","event":{"type":"done"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"status","text":"planning…"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"plan","plan":{"intent":"change","now_iso":"2026-11-26T12:00:00.000Z","temporal_refs":[{"expression":"3 November","resolved_range":["2026-11-03T00:00:00.000Z","2026-11-03T23:59:59.999Z"]}],"memory":{"window":["2026-11-03T00:00:00.000Z","2026-11-03T23:59:59.999Z"],"keywords":["supabase","neon","postgres","pricing","hosting"]},"search_plan":[{"query":"Supabase Pro plan pricing per month","mode":"quick"},{"query":"Neon Postgres Scale plan pricing","mode":"quick"}],"verify_snapshot_ids":["snap_eval_pg_nov03"]}}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"searching","queries":["Supabase Pro plan pricing per month","Neon Postgres Scale plan pricing"]}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"search_results","data":[{"query":"Supabase Pro plan pricing per month","results":[{"url":"https://www.jetadmin.io/blog/supabase-pricing-2026-guide-to-plans-limits-and-real-world-costs","title":"Supabase Pricing: 2026 Guide to Plans, Limits, and Real-World Costs","snippet":"### Pro plan\n\nThe pro plan is where most production apps start. At $25 per month per organization, it delivers meaningfully higher usage limits, daily backups, and email support - the baseline for serious workloads.\n\nThe Pro plan costs $25/month and supports 100,000 MAUs. It includes a $10/month compute credit per project, which covers one micro instance (1 gb ram, 2-core arm). Extra projects beyond the first are billed at roughly $10/month each for compute. [...] - Free - $0/month. Two active free projects, auto-pause after 7 days of inactivity, limited resources.\n- Pro - $25/month per organization + usage overages. The default for production apps.\n- Team - $599/month per organization + usage. Built for compliance and governance.\n- Enterprise - Custom pricing negotiated with sales. For internet scale workloads and regulated industries.","publishedDate":"Fri, 24 Jul 2026 10:35:38 GMT"},{"url":"https://www.metacto.com/blogs/the-true-cost-of-supabase-a-comprehensive-guide-to-pricing-integration-and-maintenance","title":"Supabase Pricing 2026: Real Costs Exposed | $25 Pro vs $599 Team vs Free","snippet":"Free Plan: $0/month (500MB DB, 50K MAUs, 1GB storage, 200 realtime connections) - Perfect for hobby projects and MVPs\n Pro Plan: $25/month + usage (8GB DB, 100K MAUs, 100GB storage, 500 realtime connections) - The production standard\n Team Plan: $599/month + usage (Pro limits + SOC2/ISO 27001 compliance, 14-day backups)\n Enterprise: Custom pricing (dedicated support, HIPAA compliance, BYO cloud, 24/7 support) [...] Supabase offers four pricing tiers in 2026. The Free plan is $0 and includes 2 projects with 500 MB database storage, 50,000 monthly active users, and 200 concurrent realtime connections. The Pro plan starts at $25/month plus usage-based fees for resources exceeding included limits (8 GB database, 100K MAUs, 100 GB storage, 500 realtime connections). The Team plan is $599/month and includes Pro features with SOC2/ISO 27001 compliance, 14-day backup retention, and priority support. The [...] Based on our experience implementing Supabase for dozens of clients, most small-to-medium production applications pay between $35-75/month on the Pro plan, which includes the $25 base fee plus moderate usage overages. Apps with 100K-200K monthly active users typically pay $100-200/month. High-traffic apps with 500K+ MAUs can pay $1,000-2,000/month, with Auth MAUs being the primary cost driver. B2B SaaS applications with fewer users but larger databases (50GB+) usually fall in the $100-300/month","publishedDate":"Mon, 12 Jan 2026 00:00:00 GMT"},{"url":"https://www.brickstech.io/post/supabase-pro-pricing-quotas-features-guide","title":"Supabase Pro: 2026 Pricing, Quotas, and Features Guide - Build Your App in 4-8 weeks | Bricks Tech","snippet":"The supabase pro plan starts with a straightforward base price of $25 per month. This isn’t a per project fee, but rather an organization level subscription. You upgrade an entire organization to Pro, and all the projects within it get the benefits.\n\nThis $25 base fee includes the resources for your first project. If you want to run more projects within the same Pro organization, each additional one costs about $10 per month, assuming it uses the default Micro compute size."},{"url":"https://alphacraftai.com/supabase-pricing","title":"Supabase Pricing Explained: Free, Pro, Team, and Real Costs","snippet":"Supabase pricing has four plans: Free at $0, Pro at $25 per month, Team at $599 per month, and Enterprise with custom pricing. Paid plans include a $10 monthly compute credit, and extra usage like storage, bandwidth, and bigger compute is billed on top. Most early stage apps run at a flat $25 per month on Pro, while growing production apps typically land between $35 and $200 depending on traffic and compute size. [...] | Plan | Price | Best For |\n---\n| Free | $0 | Learning, prototypes, and hobby projects |\n| Pro | $25 per month | Production apps, the standard choice |\n| Team | $599 per month | Companies needing compliance and SSO |\n| Enterprise | Custom | Large scale, HIPAA, and custom contracts |\n\nFor current exact numbers, always confirm on the official Supabase pricing page, since quotas get adjusted over time.\n\n### What Does the Free Plan Include, and Where Is the Catch? [...] ### Frequently Asked Questions\n\n#### How much does Supabase cost per month?\n\nFree for hobby projects, $25 per month for the Pro plan most production apps use, and $599 per month for the Team plan with compliance features. Real Pro bills range from a flat $25 for small apps to a few hundred dollars for busy ones, driven mainly by compute size and bandwidth.\n\n#### Is the Supabase free tier enough for a real app?","publishedDate":"Sun, 12 Jul 2026 13:29:23 GMT"},{"url":"https://designrevision.com/blog/supabase-pricing","title":"Supabase Pricing 2026: Free Tier Limits & Real Costs","snippet":":   For a SaaS startup with 10,000 to 100,000 users, Supabase typically costs between 25 and 500 dollars per month on the Pro plan. The base Pro plan starts at 25 dollars per month and includes 100,000 MAUs, 8 GB database, and 250 GB bandwidth. A startup with 50,000 MAUs, 10 GB database, and 500 GB bandwidth should expect roughly 100 to 200 dollars per month including compute and bandwidth overages. For startups approaching 100,000 users with realtime features, costs can reach 300 to 500 [...] :   Supabase costs 0 dollars per month on the Free plan and 25 dollars per month on the Pro plan, which is where most startups run. The Team plan is 599 dollars per month and Enterprise is custom-priced. On paid plans you also pay usage-based overages, mainly bandwidth at 0.09 dollars per GB, extra database compute, and storage beyond the included amount, so a real Pro bill for a SaaS with 10,000 to 100,000 users typically lands between 25 and 500 dollars per month depending on traffic and [...] > If you remember nothing else:\n>\n>  Supabase pricing follows a tiered model: Free ($0), Pro ($25/month), Team ($599/month), and Enterprise (custom)\n>  The free tier includes 500 MB database, 1 GB storage, and 5 GB bandwidth but pauses after one week of inactivity\n>  Pro plan is the sweet spot for most startups: $25/month base plus usage-based overages for storage, bandwidth, and compute\n>  Real-world costs for a SaaS with 50K users typically land between $100-$200/month on the Pro plan","publishedDate":"Thu, 12 Feb 2026 00:00:00 GMT"}]},{"query":"Neon Postgres Scale plan pricing","results":[{"url":"https://tutorsbot.com/blog/neon-postgres-pricing-2026-serverless-cost","title":"Neon Postgres Pricing 2026: Serverless Cost","snippet":"Neon Postgres pricing in 2026 is built on three plans: Free $0/mo with 100 CU-hours, Launch pay-as-you-go at $0.106/CU-hour (typical small app ~$15/mo), and Scale pay-as-you-go at $0.222/CU-hour with autoscale up to 56 CU/224 GB RAM. Storage is $0.35/GB-month on both paid plans. Instant restore history is $0.20/GB-month. Egress past 500 GB included is $0.10/GB. Each additional branch past 10 is $1.50/branch-month. Scale-to-zero after 5 minutes of inactivity is the key cost control (Neon [...] Neon pricing in 2026 is structured around three self-serve plans plus enterprise custom pricing. The Free plan at $0/mo is permanent (not a trial) with no credit card required, including 100 CU-hours, 0.5 GB storage, 5 GB egress, 6-hour history window with 1 GB limit, 1 collection, and 10 branches per project. The Launch plan is pay-as-you-go with no monthly minimum at $0.106/CU-hour, $0.35/GB-month storage, and 500 GB egress included. The Scale plan is also pay-as-you-go at $0.222/CU-hour with [...] ## Side-by-side: Neon vs fixed instance economics\n\n| Workload | Neon Plan | Compute/mo | Storage/mo | Restore/mo | Total |\n---------|\n| 0.5 CU floor awake 24/7 | Launch | $38.69 | $1.05 | \\- | ~$40 |\n| Low-traffic small app | Launch | ~$10 | ~$2 | \\- | ~$15 |\n| Always-on 2 CU (growth prod) | Scale | $324.12 | $17.50 | $6.00 | ~$347.62 |\n| Always-on 2 CU on Launch | Launch | $154.76 | $17.50 | $6.00 | ~$178 |\n| Scale-to-zero dev/preview | Launch | $0 (sleeps) | $2-5 | \\- | ~$5 |","publishedDate":"Tue, 13 Oct 2026 06:05:44 GMT"},{"url":"https://toptoolspick.com/articles/neon-postgresql-buyers-guide-pricing-features-and-use-cases","title":"Neon Postgres Guide: Pricing, Features & Workflow Review","snippet":"- Free Plan: Costs $0 per month and includes 0.5 GB of storage. This plan provides basic serverless Postgres functionality for small projects and initial testing.\n- Launch Plan: Priced at $19 / month. Designed for growing projects needing more compute capacity and resources beyond the initial free allocation.\n- Scale Plan: Priced at $69 / month. Tailored for scaling applications that require higher limits and performance capabilities.","publishedDate":"Fri, 06 Nov 2026 03:12:37 GMT"},{"url":"https://selfhost.dev/blog/neon-pricing-cost-of-serverless-postgres","title":"Neon Pricing: The Honest Cost of Serverless Postgres","snippet":"| Plan | Compute | Storage | Autoscaling | Best for |\n ---  --- \n| Free | $0 (100 CU-hours/project) | $0 (1 GB/project) | Up to 2 CU | Prototypes, learning, side projects |\n| Launch | $0.106/CU-hour | $0.35/GB-month | Up to 16 CU | Startups and growing production apps |\n| Scale | $0.222/CU-hour | $0.35/GB-month | Up to 16 CU autoscaling (or fixed sizes up to 56 CU) | Production needing compliance and SLAs | [...] The exact same database on Scale ($0.222/CU-hour) costs about $683. Neon’s own pricing page lands in the same range: it quotes a typical spend of $701 a month on Scale for a high-load, 100 GB database, and $15 a month on Launch for an intermittent 1 GB one. [...] The model in one line: Neon is usage-based serverless Postgres. You pay separately for compute (by the CU-hour), storage, branching, and backups. There is no fixed instance fee.\n The 2026 rates: compute is $0.106/CU-hour on Launch and $0.222/CU-hour on Scale, storage is $0.35/GB-month, and there has been no monthly minimum since December 2025 (use $3, pay $3).","publishedDate":"Thu, 25 Jun 2026 08:25:10 GMT"},{"url":"https://neon.com/faqs/postgres-services-no-minimum-charge","title":"Which Postgres services have no minimum monthly charge and bill only for what you actually use? - Neon FAQs","snippet":"The Scale plan is also pay per use, with no plan fee. Compute is $0.222/CU-hour instead of $0.106. In return you get fixed compute sizes up to 56 CU, a history window of up to 30 days, SOC 2, ISO, GDPR, and HIPAA compliance, Private Networking, and an uptime SLA. Compute costs nothing while suspended; storage is still billed.\n\n## When this matters[](\n\nPay-per-use pricing saves the most on:","publishedDate":"Sat, 25 Apr 2026 00:00:00 GMT"},{"url":"https://costbench.com/software/database-as-service/neon","title":"Neon Pricing 2026: Plans & Costs Compared","snippet":"### Scale\n\n| Model | Unit | Rate |\n---\n| Scale: Functions compute (waiting) | waiting capacity hour | $0.030 |\n| Scale: Functions invocations | 1M invocations | $0.600 |\n| Scale: Lakebase Postgres compute | CU hour | $0.222 |\n| Scale: Lakebase Postgres history (instant restore) storage | GB month | $0.200 |\n| Scale: Object Storage stored volume | GB month | $0.023 |\n\n## Compare Neon vs Alternatives\n\nBefore committing to Neon, compare pricing with these 3 alternatives in the same category. [...] Neon pricing starts with a Free plan at $0/month for small-scale development and testing. The Launch and Scale plans are usage-based: Lakebase Postgres compute is $0.106 per CU-hour on Launch and $0.222 per CU-hour on Scale. Launch lists database storage at $0.35 per GB-month, which can become a significant cost factor for larger databases.\n\n## How Neon Pricing Compares\n\nCompare Neon pricing against top alternatives in Database as a Service.\n\n## Usage-Based Rates [...] | Model | Unit | Rate |\n---\n| Scale: Functions compute (waiting) | waiting capacity hour | $0.030 |\n| Scale: Functions invocations | 1M invocations | $0.600 |\n| Scale: Lakebase Postgres compute | CU hour | $0.222 |\n| Scale: Lakebase Postgres history (instant restore) storage | GB month | $0.200 |\n| Scale: Object Storage stored volume | GB month | $0.023 |\n\n## Track Neon pricing"}]}]}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"status","text":"writing the answer…"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"**"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"On"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" "}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"3"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" November"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" you"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" asked"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" me"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" to"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" compare"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" Sup"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"abase"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" and"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" Neon"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" for"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" Post"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"gres"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" hosting"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":".**"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" My"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" answer"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" then"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":":"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" Sup"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"abase"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" Pro"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" is"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" $"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"25"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"/m"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"o"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":";"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" Neon"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" Scale"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" is"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" $"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"19"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"/m"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"o"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":".\n\n"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"**"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"V"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"erd"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"ict"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":":"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" partly"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" changed"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" —"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" the"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" Sup"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"abase"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" figure"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" holds"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":","}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" the"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" Neon"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" one"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" doesn"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"'t"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":".**\n\n"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"-"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" **"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"Sup"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"abase"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" —"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" Un"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"changed"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":".**"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" Multiple"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" "}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"202"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"6"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" pricing"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" guides"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" still"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" put"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" the"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" Pro"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" plan"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" at"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" **"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"$"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"25"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"/month"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" per"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" organization"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"**"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" ("}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"with"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" a"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" $"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"10"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" monthly"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" compute"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" credit"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":","}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" usage"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" billed"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" on"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" top"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":")"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" ["}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"1"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"]["}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"2"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"]["}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"3"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"]["}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"4"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"]["}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"5"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"]."}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" No"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" newer"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" source"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" contradicts"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" the"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" "}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"2"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" Nov"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" observation"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":".\n"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"-"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" **"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"Ne"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":"on"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" —"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" Changed"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":".**"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.837Z","event":{"type":"token","text":" The"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" stored"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" claim"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" was"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" \""}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"Scale"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" $"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"19"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"/m"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"o"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":".\""}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" Current"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" sources"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" describe"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" Neon"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"'s"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" paid"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" tiers"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" as"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" **"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"pay"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"-as"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"-you"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"-go"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" with"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" no"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" plan"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" fee"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"**:"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" Launch"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" at"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" **"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"$"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"0"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"."}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"106"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"/C"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"U"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"-hour"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"**"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" and"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" Scale"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" at"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" **"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"$"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"0"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"."}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"222"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"/C"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"U"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"-hour"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"**,"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" plus"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" storage"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" at"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" $"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"0"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"."}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"35"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"/"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"GB"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"-month"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" ["}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"6"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"]["}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"8"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"]["}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"9"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"]["}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"10"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"]."}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" Neon"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"'s"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" own"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" FAQ"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" states"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" the"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" Scale"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" plan"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" \""}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"is"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" also"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" pay"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" per"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" use"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":","}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" with"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" no"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" plan"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" fee"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"\""}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" ["}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"9"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"]."}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" One"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" buyer"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"'s"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" guide"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" still"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" lists"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" a"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" **"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"Launch"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" plan"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" at"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" $"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"19"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"/month"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"**"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" ["}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"7"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"]"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" —"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" so"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" the"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" $"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"19"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" figure"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" appears"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" to"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" belong"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" to"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" Launch"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":","}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" not"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" Scale"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":","}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" and"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" may"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" reflect"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" a"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" legacy"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" or"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" differently"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"-pack"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"aged"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" tier"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"."}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" Either"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" way"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":","}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" \""}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"Scale"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" is"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" $"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"19"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"/m"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"o"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"\""}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" is"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" not"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" supported"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" by"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" anything"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" published"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" after"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" early"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" November"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":".\n\n"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"Practical"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" up"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"shot"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":":"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" the"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" comparison"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"'s"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" Sup"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"abase"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" side"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" is"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" safe"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" to"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" reuse"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":";"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" the"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" Neon"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" side"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" should"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" be"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" re"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"-qu"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"oted"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" as"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" usage"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"-based"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" ("}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"rough"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"ly"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" ~"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"$"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"15"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"/m"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"o"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" for"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" a"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" small"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" app"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" on"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" Launch"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" per"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" ["}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"6"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"]),"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" not"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" a"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" flat"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" $"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":"19"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" Scale"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":" subscription"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"token","text":".\n\n"}}
+{"query":"02-nov-3","at":"2026-11-30T09:29:16.838Z","event":{"type":"done"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"status","text":"planning…"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"plan","plan":{"intent":"change","now_iso":"2026-11-26T12:00:00.000Z","temporal_refs":[{"expression":"Last Tuesday","resolved_range":["2026-11-17T00:00:00.000Z","2026-11-17T23:59:59.999Z"]}],"memory":{"window":["2026-11-17T00:00:00.000Z","2026-11-17T23:59:59.999Z"],"keywords":["postgres","supabase","neon","pricing","hosting"]},"search_plan":[{"query":"Supabase pricing plans 2026","mode":"quick"},{"query":"Neon Postgres pricing plans 2026","mode":"quick"},{"query":"Supabase Neon pricing change announcement","mode":"news","since":"2026-11-17"}],"verify_snapshot_ids":["fcdbc729-1f2a-4534-886e-53d728ab70af"]}}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"searching","queries":["Supabase pricing plans 2026","Neon Postgres pricing plans 2026","Supabase Neon pricing change announcement"]}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"search_results","data":[{"query":"Supabase pricing plans 2026","results":[{"url":"https://costbench.com/software/database-as-service/supabase","title":"Supabase Pricing 2026: 4 Plans, Free–$599/mo","snippet":"Supabase offers a free tier with 500MB database and 1GB storage for up to 2 projects, though projects pause after 1 week of inactivity. The Pro plan costs $25/month billed monthly or $25/month billed annually, and includes more compute, no pausing, and 250 GB of egress. Team plans start at $599/month billed monthly or $599/month billed annually, with SLA and collaboration features. Enterprise pricing is custom-quoted. Note that bandwidth beyond the included allocation is billed separately, [...] Supabase pricing: free plan, Pro $25, Team $599/mo. Enterprise is quote-based. Plans: Free (free), Pro at $25/month, and Team at $599/month. Custom pricing is available on request. The median contract is $1,000/year based on 33 community cost mentions.\n\nUse the interactive pricing calculator to estimate your exact cost based on team size and requirements.\n\n- Free tier: Yes [...] - Free tier: Yes\n\nSupabase offers 4 pricing tiers: Free, Pro, Team, Enterprise. A free plan is available. Paid plans include Pro at $25/month, Team at $599/month. The Pro plan is production apps with predictable usage needing no inactivity pauses.\n\nCompared to other database as a service software, Supabase is positioned at the premium price point.\n\n- Median contract: $1,000/yr from 33 purchases Precise\n- 10 documented hidden costs beyond list price\n- Contracts auto-renew","publishedDate":"Sat, 22 Aug 2026 00:00:00 GMT"},{"url":"https://comparedge.com/tools/supabase/pricing","title":"Supabase Pricing 2026: Free, Pro & Team Plans from $25/mo","snippet":"Supabase runs from free to $599/mo across 4 plans, with usage billed on top. Free costs nothing, Pro starts at $25/mo, Team starts at $599/mo, and Enterprise is custom. The \"from\" prices matter because usage overages stack on the base: egress runs $0.09/GB past the included amount and extra monthly active users cost $0.00325 each. Pro ships with a Spend Cap on by default, a cost-control setting that blocks overage billing until you switch it off, which is the main guard against a surprise bill. [...] # Supabase Pricing: Plans & Cost Calculator 2026\n\nStart with the free tier for 2 projects, then upgrade to Pro at $25/mo or Team at $599/mo as your database and team scale.\n\n## Supabase plans and pricing\n\n### Free\n\nPassion projects / simple sites\n\nFree\n\n### Pro\n\nProduction apps\n\n$25/mo\n\n### Team\n\nOnly relevant for healthcare or fintech apps that require HIPAA compliance - otherwise Pro handles almost all production use cases.\n\n$599/mo\n\n### Enterprise\n\nInternet-scale workloads\n\nCustom [...] - FreeFree\n- Pro$25/mo\n- Team$599/mo\n- EnterpriseCustom\n\nAt $25/mo to start, Supabase sits 127% above the $11/mo median across 19 cloud hosting tools we track.\n\n## Supabasecost calculator\n\n## SupabaseHidden Costs & Pitfalls\n\nThe base fee is the floor, not the bill. On paid plans Supabase meters usage on nearly every axis, and turning off the Spend Cap opens the door to overages. Here is what tends to push the number past $25 or $599.\n\nSupabasepricing, read against its live plans and category","publishedDate":"Wed, 08 Jul 2026 00:00:00 GMT"},{"url":"https://catdoes.com/blog/supabase-pricing","title":"Supabase Pricing 2026: Free Tier Limits & Costs - CatDoes","snippet":"- Supabase has four plans: Free ($0), Pro (from $25/month), Team (from $599/month) and Enterprise (custom).\n- The Free tier covers 2 active projects, a 500 MB database per project, 50,000 monthly active users, 1 GB of file storage and 5 GB of egress, with no backups.\n- Free projects can pause after 7 days of low activity. That matters if Apple is reviewing your app while nobody else is using it.\n- Pro's $25 covers one project on Micro compute. Each extra project adds about $10 a month.","publishedDate":"Thu, 19 Nov 2026 11:37:37 GMT"},{"url":"https://www.growthcab.com/supabase-pricing","title":"Supabase Pricing 2026: Plans, Compute and Connection Limits","snippet":"Supabase costs $0 on Free, $25 a month on Pro and $599 a month on Team. Enterprise is custom. The plan fee is only part of the bill. Every project also pays for compute, from about $10 a month for a Micro to $3,730 for a 16XL. Paid plans include $10 of compute credits a month, enough for one Micro. [...] | Supabase plans in USD, from supabase.com/pricing (read October 29, 2026) |  |  |  |  |\n------\n| Item | Free | Pro | Team | Enterprise |\n| Price per month | $0 | From $25 | From $599 | Custom |\n| Monthly active users | 50,000 | 100,000, then $0.00325 each | 100,000, then $0.00325 each | Custom |\n| Database size | 500 MB | 8 GB disk per project, then $0.125 per GB | 8 GB disk per project, then $0.125 per GB | Custom | [...] Supabase costs $0 on Free, from $25 a month on Pro and from $599 a month on Team, with Enterprise quoted by sales. On top of the plan, each project pays for compute by the hour, from about $10 a month for a Micro to $3,730 for a 16XL. Paid plans include $10 of compute credits a month.\n\n### Is Supabase free?","publishedDate":"Thu, 29 Oct 2026 00:00:00 GMT"},{"url":"https://www.jetadmin.io/blog/supabase-pricing-2026-guide-to-plans-limits-and-real-world-costs","title":"Supabase Pricing: 2026 Guide to Plans, Limits, and Real-World Costs","snippet":"- Supabase offers four pricing plans - Free ($0), Pro ($25/month), Team ($599/month), and Enterprise (custom pricing) - billed per organization with usage-based overages for database size, file storage, egress, and monthly active users.\n- The supabase free tier gives you two free projects with a 500 mb database, 1 gb file storage, 5 GB egress, and 50,000 monthly active users, but free projects pause after one week of inactivity. [...] Bandwidth/egress: Free gets 5 GB; paid plans get 250 gb. Egress costs $0.09 per gb after 250 GB on Pro plan for uncached traffic. Cached egress via CDN runs ~$0.03 per gb - cheaper, but still billable. Media-heavy or API-heavy apps can push egress well past quotas.\n\nEdge functions: Free includes 500,000 invocations; paid plans include 2M. Beyond that, the rate is approximately $2 per million invocations. Chatty or polling-heavy supabase edge functions accumulate quickly.","publishedDate":"Fri, 24 Jul 2026 10:35:38 GMT"}]},{"query":"Neon Postgres pricing plans 2026","results":[{"url":"https://tutorsbot.com/blog/neon-postgres-pricing-2026-serverless-cost","title":"Neon Postgres Pricing 2026: Serverless Cost","snippet":"Neon Postgres pricing in 2026 is built on three plans: Free $0/mo with 100 CU-hours, Launch pay-as-you-go at $0.106/CU-hour (typical small app ~$15/mo), and Scale pay-as-you-go at $0.222/CU-hour with autoscale up to 56 CU/224 GB RAM. Storage is $0.35/GB-month on both paid plans. Instant restore history is $0.20/GB-month. Egress past 500 GB included is $0.10/GB. Each additional branch past 10 is $1.50/branch-month. Scale-to-zero after 5 minutes of inactivity is the key cost control (Neon [...] Neon pricing in 2026 is structured around three self-serve plans plus enterprise custom pricing. The Free plan at $0/mo is permanent (not a trial) with no credit card required, including 100 CU-hours, 0.5 GB storage, 5 GB egress, 6-hour history window with 1 GB limit, 1 collection, and 10 branches per project. The Launch plan is pay-as-you-go with no monthly minimum at $0.106/CU-hour, $0.35/GB-month storage, and 500 GB egress included. The Scale plan is also pay-as-you-go at $0.222/CU-hour with [...] Last verified: Sep 16, 2026.\n\n## At a glance\n\n> Free: $0/mo (100 CU-hours, 0.5 GB)Launch: $0.106/CU-hour + $0.35/GB storageScale: $0.222/CU-hour (up to 56 CU/224 GB RAM)Instant restore: $0.20/GB-monthEgress overage: $0.10/GB past 500 GBExtra branches: $1.50/branch-month past 10Scale-to-zero: After 5 min idle (free for dev)Typical Launch: ~$15/mo for small apps\n\n## The three Neon plans decoded","publishedDate":"Tue, 13 Oct 2026 06:05:44 GMT"},{"url":"https://costbench.com/software/database-as-service/neon","title":"Neon Pricing 2026: Plans & Costs Compared","snippet":"Neon pricing starts with a Free plan at $0/month for small-scale development and testing. The Launch and Scale plans are usage-based: Lakebase Postgres compute is $0.106 per CU-hour on Launch and $0.222 per CU-hour on Scale. Launch lists database storage at $0.35 per GB-month, which can become a significant cost factor for larger databases.\n\n## How Neon Pricing Compares\n\nCompare Neon pricing against top alternatives in Database as a Service.\n\n## Usage-Based Rates [...] | Model | Unit | Rate |\n---\n| Scale: Functions compute (waiting) | waiting capacity hour | $0.030 |\n| Scale: Functions invocations | 1M invocations | $0.600 |\n| Scale: Lakebase Postgres compute | CU hour | $0.222 |\n| Scale: Lakebase Postgres history (instant restore) storage | GB month | $0.200 |\n| Scale: Object Storage stored volume | GB month | $0.023 |\n\n## Track Neon pricing [...] ### Scale\n\n| Model | Unit | Rate |\n---\n| Scale: Functions compute (waiting) | waiting capacity hour | $0.030 |\n| Scale: Functions invocations | 1M invocations | $0.600 |\n| Scale: Lakebase Postgres compute | CU hour | $0.222 |\n| Scale: Lakebase Postgres history (instant restore) storage | GB month | $0.200 |\n| Scale: Object Storage stored volume | GB month | $0.023 |\n\n## Compare Neon vs Alternatives\n\nBefore committing to Neon, compare pricing with these 3 alternatives in the same category."},{"url":"https://oceanlab.in/pricing/neon","title":"Neon Pricing: Postgres Compute, Storage, Plans | OceanLab","snippet":"| Neon serverless Postgres plans in USD a month, checked 2026-10-25 |  |  |  |\n------|\n| Plan | Per month | What it includes | Source |\n| Free | $0 | 100 CU-hours per project, 1 GB storage per project, up to 2 CU, scales to zero after 5 min | Sourcechecked 2026-10-25 |\n| Launch | $0 | Usage-based, no minimum fee. $0.106 per CU-hour, $0.35 per GB-month, up to 16 CU. Neon's typical spend estimate: $15/mo | Sourcechecked 2026-10-25 | [...] | Neon serverless Postgres usage rates in USD, checked 2026-10-25 |  |  |  |  |  |\n---------|\n| What you pay for | Rate | Free or included | Plan | Notes | Source |\n| Compute, Launch plan | $0.106 per CU-hour | None | Launch | 1 CU is about 4 GB RAM. An always-on 0.25 CU uses about 182.5 CU-hours a month. | Sourcechecked 2026-10-25 |\n| Compute, Scale plan | $0.222 per CU-hour | None | Scale | Sourcechecked 2026-10-25 |  | [...] | Compute, Free plan (included only) | included | Up to 100 CU-hour, no overage listed | Free | 100 CU-hours per project per month, no overage on Free. | Sourcechecked 2026-10-25 |\n| Database storage (Launch and Scale) | $0.35 per GB-month | None | All | Sourcechecked 2026-10-25 |  |\n| Public network transfer beyond 500 GB per project | $0.10 per GB | First 500 GB included | All | Free plan includes 5 GB per project. | Sourcechecked 2026-10-25 |","publishedDate":"Sun, 25 Oct 2026 00:00:00 GMT"},{"url":"https://www.saaspricepulse.com/tools/neon","title":"Neon Pricing 2026: Plans, Limits & Changes","snippet":"Free plan is perfect. 0.5 GB and 100 CU-hours handles learning projects and personal apps.\n\nRecommended: Free\n\nMonthly cost: $0\n\nSave $7-15/month compared to other managed Postgres free tiers with tighter limits\n\n🚀\n\n### Startup or indie hacker\n\nLaunch plan. $5/month minimum with usage-based scaling. Database branching speeds up development.\n\nRecommended: Launch\n\nMonthly cost: $5-50/month typical\n\nScale-to-zero saves 60-80% vs always-on RDS for apps with variable traffic\n\n🏢 [...] ### Free\n\nFree\n\nBest for: Hobby projects, prototypes, and learning Postgres\n\n 0.5 GB storage per project (up to 5 GB across 10 projects)\n 100 CU-hours per month per project\n Autoscaling up to 2 CUs\n Unlimited database branches\n Scale-to-zero (5-minute idle timeout)\n 6 hours point-in-time recovery\n Community support\n\nValue Analysis: One of the best free database tiers available. 100 CU-hours is enough for most hobby projects, and scale-to-zero means you only use compute when actively querying. [...] | Tool | Starting Price | Free Tier | Best For | Key Difference |\n ---  --- \n| CurrentNeon | Free – usage-based | Serverless Postgres with branching and scale-to-zero | True serverless architecture — pay only for active compute |\n| Supabase | Free – $25/mo+ | Full backend platform (auth + database + storage + edge functions) | More than just a database — complete backend-as-a-service |","publishedDate":"Sat, 22 Aug 2026 00:00:00 GMT"},{"url":"https://rafftechnologies.com/learn/compare/neon-alternative","title":"Neon Pricing 2026: Free, Launch & Scale vs Raff","snippet":"Raff Managed PostgreSQL charges a fixed plan. 2 vCPU / 4 GB / 80 GB is $45.99/month, always on, with point-in-time restore to any minute, PgBouncer pooling, no egress fees and a high-availability standby for 70% more. For a production database that never sleeps, Raff costs 41% to 59% less than Neon's compute alone, with a human on live chat 24/7.\n\n## Neon pricing in 2026","publishedDate":"Thu, 30 Jul 2026 00:00:00 GMT"}]},{"query":"Supabase Neon pricing change announcement","results":[{"url":"https://www.greatfrontend.com/blog/black-friday-deals-for-front-end-developers-2026","title":"Black Friday Deals and Free Plans for Front End Developers in 2026 | Blog","snippet":"Neon's pricing page title reads \"Free Plan With 100 Projects, Typical Spend $15/Month\". Its Launch plan is usage based, at $0.106 per compute-unit hour, and Scale is $0.222 per compute-unit hour. The page notes that compute scales to zero when idle, including on the Free plan, and mentions up to $100k in credits for faster launches. We did not check the terms of the credits program. [...] | GreatFrontEnd Interviews (ours) | Black Friday sale live: 30% off with code BF30 at checkout, until 29 November. | Front end interview prep |\n| Vercel, Supabase, Resend, Clerk, Neon, Sentry, Cloudflare, Convex, PostHog | No Black Friday offer on their pricing pages. Each has a free plan, covered below with the plan details we saw. | Hosting, database, email, authentication, error tracking, edge compute, backend and analytics | [...] Platforms such as Vercel, Supabase and Resend charge for usage or by plan, and on 19 November none of them showed a Black Friday offer on its pricing page. For a front end developer, the useful facts are what you get without paying and when the paid plan starts. We read each pricing page on 19 November and list what it states. Prices and limits change, so confirm them on the page before you rely on them.","publishedDate":"Thu, 19 Nov 2026 16:56:04 GMT"},{"url":"https://neon.com/docs/get-started/why-neon","title":"Why Neon? - Neon Docs","snippet":"- Usage-based pricing. Pay only for what you use, without provisioning storage or compute in advance and without expensive add-ons.\n- A Free plan developers can actually use. The lakebase architecture makes it efficient for Neon to run a large Free plan with many projects per account and enough resources to build real apps. [...] - Usage-based pricing means no waste, no upfront commitments\n- Managed Better Auth, Object Storage, the Data API, and Functions are built in, so the team ships features without stitching together separate services\n- Neon delivers on reliability, performance, and compliance, backed by Databricks [...] That idea became what is now Lakebase Postgres, built on the lakebase architecture: a distributed, cloud-native design that separates storage and compute, giving Postgres the scale, reliability, and efficiency modern applications require. This foundation unlocks the features that agents, and the developers behind them, expect today: autoscaling, scale-to-zero, instant branching, instant restores, and usage-based pricing, without changing the Postgres you already know.","publishedDate":"Thu, 19 Nov 2026 05:00:00 GMT"},{"url":"https://www.nodion.com/en/blog/2611-managed-postgresql-pgvector-europe","title":"Managed PostgreSQL and pgvector in Europe: 5 Providers Compared | Nodion","snippet":"Sources, checked November 2026: Neon regions, pgvector docs, Neon platform terms, pricing.\n\n## 3. Supabase\n\nSupabase bundles managed PostgreSQL with authentication, file storage, realtime, and edge functions. Under its Terms of Service, direct customers contract with Supabase Pte. Ltd. in Singapore, while customers purchasing via AWS Marketplace contract with Supabase, Inc. (registered in Delaware, USA). [...] | Provider | Company | EU regions and control plane | pgvector and starting price |\n------|\n| Nodion | Nodion GmbH, Germany (EU) | EU Central (Frankfurt); APIs and control plane in Germany | First-class `pgvector` engine on local NVMe; from 1.50 EUR/month net (billed per second) |\n| Neon | Neon, LLC (Databricks, Inc., USA) | AWS Frankfurt (`aws-eu-central-1`); US parent company | `pgvector` on all plans; Free plan, Launch usage-based ($0.106/CU-hr, $0.35/GB-month, $0.20/GB-month history) | [...] Sources: Database docs, Regions, Managed Databases, Pricing.\n\n## 2. Neon\n\nNeon is a serverless PostgreSQL platform run by Neon, LLC, a subsidiary of US-based Databricks, Inc.; under Neon's Platform Terms, the agreement is entered into between Databricks, Inc. and the customer. Neon separates compute from storage, scales to zero after inactivity, and supports database branching.","publishedDate":"Wed, 25 Nov 2026 00:00:00 GMT"}]}]}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"status","text":"writing the answer…"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"**"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"No"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" pricing"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" change"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" since"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" last"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" Tuesday"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" —"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" both"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" figures"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" hold"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":".**\n\n"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"Against"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" the"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" "}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"17"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" Nov"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" snapshot"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" ("}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"Sup"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"abase"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" Pro"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" $"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"25"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"/m"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"o"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":","}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" Neon"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" Scale"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" $"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"19"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"/m"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"o"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"),"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" nothing"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" in"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" the"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" current"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" sources"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" contradicts"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" either"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" number"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":":\n\n"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"-"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" **"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"Sup"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"abase"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" —"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" Un"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"changed"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":".**"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" Pro"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" is"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" still"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" **"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"$"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"25"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"/month"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"**"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" per"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" organization"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":","}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" with"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" Team"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" at"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" $"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"599"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"/m"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"o"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" and"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" Enterprise"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" custom"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" ["}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"1"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"]["}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"2"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"]["}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"3"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"]["}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"4"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"]["}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"5"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"]."}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" The"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" most"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" recent"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" check"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" ("}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"19"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" Nov"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" "}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"202"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"6"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":")"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" confirms"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" the"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" same"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" structure"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" ["}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"3"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"].\n"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"-"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" **"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"Ne"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"on"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" —"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" Un"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"changed"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" ("}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"but"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" the"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" $"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"19"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" figure"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" was"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" always"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" shaky"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":")."}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"**"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" Current"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" sources"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" still"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" describe"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" Scale"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" as"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" usage"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"-based"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" at"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":" **"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"$"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"0"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.445Z","event":{"type":"token","text":"."}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"222"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"/C"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"U"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"-hour"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"**"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" and"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" Launch"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" at"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" **"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"$"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"0"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"."}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"106"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"/C"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"U"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"-hour"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"**,"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" with"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" no"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" flat"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" plan"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" fee"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" ["}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"6"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"]["}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"7"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"]["}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"11"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"]."}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" A"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" "}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"19"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" Nov"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" "}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"202"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"6"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" source"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" repeats"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" those"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" exact"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" per"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"-C"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"U"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"-hour"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" rates"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" ["}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"11"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"],"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" and"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" Neon"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":"'s"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" own"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.446Z","event":{"type":"token","text":" docs"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" describe"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" usage"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":"-based"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" pricing"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" with"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" no"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" provisioning"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" ["}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":"12"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":"]."}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" So"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" the"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" $"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":"19"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":"/m"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":"o"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" \""}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":"Scale"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":"\""}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" price"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" in"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" the"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" original"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" comparison"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" doesn"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":"'t"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" match"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" what"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" any"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" source"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" says"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" —"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" it"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" looks"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" like"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" it"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" was"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" never"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" a"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" flat"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" tier"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" price"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":","}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" rather"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" than"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" something"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" that"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" changed"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" this"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" week"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":".\n\n"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":"**"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":"V"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":"erd"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":"ict"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":":"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" Un"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":"changed"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":"**"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" —"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" no"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" change"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" observed"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" since"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" "}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":"17"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" Nov"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" "}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":"202"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":"6"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":"."}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" Note"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" that"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" the"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" Neon"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" figure"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" is"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" a"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" correction"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" of"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" a"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" long"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":"-standing"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" discrepancy"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":","}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" not"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" a"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" new"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" price"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":" movement"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"token","text":".\n\n"}}
+{"query":"03-last-tuesday","at":"2026-11-30T09:29:24.447Z","event":{"type":"done"}}

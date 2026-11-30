@@ -1,0 +1,118 @@
+{
+  "runAt": "2026-11-30T09:28:58.619Z",
+  "runId": "2026-11-30T09-28-58-619Z",
+  "engine": {
+    "model": "deepseek-chat",
+    "search": "tavily"
+  },
+  "injectedClock": "2026-11-26T12:00:00.000Z",
+  "seeded": {
+    "crm": "snap_eval_crm_nov19",
+    "postgres": "snap_eval_pg_nov03"
+  },
+  "queries": [
+    {
+      "id": "01-crm",
+      "label": "CRM shortlist: pricing and launches since Monday",
+      "durationMs": 9674,
+      "events": [
+        "status",
+        "plan",
+        "searching",
+        "search_results",
+        "token",
+        "done"
+      ],
+      "answerChars": 1834,
+      "citedSources": [
+        1,
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "snapshots": [
+        {
+          "id": "9b74e232-7550-456a-adb7-aed5354068c5",
+          "label": "CRM shortlist pricing and launches",
+          "observedAt": "2026-11-26T12:00:00.000Z",
+          "claims": 2,
+          "sources": 6
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "02-nov-3",
+      "label": "3 November recall and correctness re-check",
+      "durationMs": 8456,
+      "events": [
+        "status",
+        "plan",
+        "searching",
+        "search_results",
+        "token",
+        "done"
+      ],
+      "answerChars": 1272,
+      "citedSources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "snapshots": [
+        {
+          "id": "fcdbc729-1f2a-4534-886e-53d728ab70af",
+          "label": "Supabase vs Neon Postgres pricing",
+          "observedAt": "2026-11-26T12:00:00.000Z",
+          "claims": 3,
+          "sources": 10
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "03-last-tuesday",
+      "label": "Last Tuesday: Postgres hosting pricing re-check",
+      "durationMs": 7602,
+      "events": [
+        "status",
+        "plan",
+        "searching",
+        "search_results",
+        "token",
+        "done"
+      ],
+      "answerChars": 1088,
+      "citedSources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11,
+        12
+      ],
+      "snapshots": [
+        {
+          "id": "437b561c-949f-4c3f-8642-f7c5be283fb2",
+          "label": "Postgres hosting pricing recheck",
+          "observedAt": "2026-11-26T12:00:00.000Z",
+          "claims": 2,
+          "sources": 9
+        }
+      ],
+      "error": null
+    }
+  ]
+}
