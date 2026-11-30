@@ -45,8 +45,9 @@ data: {"type":"done"}
 ```
 
 The structured trailer the model uses for claims/sources is stripped before it reaches the
-browser. If it is invalid, the turn ends with `error` and **nothing is persisted** — not even
-the streamed answer.
+browser. If it is missing or invalid, the answer text is still kept as a plain episode with
+no snapshot, and the stream ends with `done`; only a genuinely broken stream ends with
+`error`.
 
 ## Scripts
 
@@ -158,7 +159,7 @@ public/
     markdown.js    small safe renderer (parsers unit-tested)
     url.js         http(s)-only URL helpers
     session.js     session id persistence
-tests/             165 tests, all offline
+tests/             168 tests, all offline
 data/              SQLite lives here (gitignored)
 ```
 

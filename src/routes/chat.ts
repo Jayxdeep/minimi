@@ -6,7 +6,7 @@ import { recallMemory, recallSnapshotIds, type Recall } from '../recall';
 import { executeSearchPlan, dedupeSearchGroups } from '../search/fanout';
 import type { SearchGroup, SearchProvider } from '../search/types';
 import { openSse, type SseStream } from '../sse';
-import type { SynthesisResult, Synthesizer } from '../synth';
+import { TrailerError, type SynthesisResult, type Synthesizer } from '../synth';
 import { safeTimezone } from '../time';
 import { ChatRequestSchema, type PlannerOutput } from '../types';
 
@@ -225,6 +225,42 @@ async function planTurn(
     );
   } catch (error) {
     if (stream.closed) return;
+
+    // The answer streamed, but there is no usable trailer. Keep the text the
+    // user already saw; never invent claims or a snapshot for it.
+    if (error instanceof TrailerError) {
+      console.warn(
+        error.reason === 'missing'
+          ? '[chat] synthesis completed without trailer; skipping snapshot.'
+          : '[chat] synthesis completed with an invalid trailer; skipping snapshot.',
+      );
+
+      try {
+        db.persistAnswer({
+          sessionId: input.sessionId,
+          content: error.answer,
+          createdAt: now.toISOString(),
+          snapshot: null,
+        });
+      } catch (persistError) {
+        const detail =
+          persistError instanceof Error
+            ? persistError.message
+            : String(persistError);
+        console.error('[chat] failed to persist degraded answer:', detail);
+        stream.send({
+          type: 'error',
+          message: 'The answer could not be saved.',
+        });
+        stream.end();
+        return;
+      }
+
+      stream.send({ type: 'done' });
+      stream.end();
+      return;
+    }
+
     const detail = error instanceof Error ? error.message : String(error);
     console.error('[chat] synthesis failed:', detail);
     stream.send({

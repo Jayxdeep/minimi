@@ -631,27 +631,37 @@ describe('POST /chat with a synthesizer', () => {
     expect(snapshots[0]?.messageId).toBe(rows[1]?.id);
   });
 
-  it('streams the answer but saves nothing when the trailer is invalid', async () => {
+  it('persists the answer without a snapshot when the trailer is missing', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {});
+
     const response = await collectSseFrom(
       synthApp('An answer with no trailer.'),
       { sessionId: 's-bad-trailer', message: 'hello' },
     );
 
+    expect(response.status).toBe(200);
+
     const events = parseEvents(String(response.body));
+    const streamed = tokenText(events);
 
-    expect(events.some((event) => event.type === 'token')).toBe(true);
-    expect(events.some((event) => event.type === 'error')).toBe(true);
-    expect(events.some((event) => event.type === 'done')).toBe(false);
+    expect(streamed).toContain('An answer with no trailer.');
+    expect(events.some((event) => event.type === 'error')).toBe(false);
+    expect(events.at(-1)).toEqual({ type: 'done' });
 
-    expect(
-      db.listMessagesBySession('s-bad-trailer').map((row) => row.role),
-    ).toEqual(['user']);
+    const rows = db.listMessagesBySession('s-bad-trailer');
+    expect(rows.map((row) => row.role)).toEqual(['user', 'assistant']);
+    expect(rows[1]?.content).toContain('An answer with no trailer.');
+
     expect(
       db.findSnapshotsByTimeRange(
         FIXED_NOW.toISOString(),
         FIXED_NOW.toISOString(),
       ),
     ).toHaveLength(0);
+
+    expect(warn).toHaveBeenCalledWith(
+      '[chat] synthesis completed without trailer; skipping snapshot.',
+    );
   });
 
   it('persists a chat answer with no snapshot', async () => {

@@ -29,6 +29,22 @@ export class SynthesisError extends Error {
   }
 }
 
+/**
+ * The answer streamed successfully but the structured trailer is missing or
+ * unusable. The route degrades: the answer is kept, the snapshot is not.
+ */
+export class TrailerError extends SynthesisError {
+  readonly answer: string;
+  readonly reason: 'missing' | 'invalid';
+
+  constructor(reason: 'missing' | 'invalid', message: string, answer: string) {
+    super(message);
+    this.name = 'TrailerError';
+    this.reason = reason;
+    this.answer = answer;
+  }
+}
+
 export interface SynthesisContext {
   message: string;
   now: Date;
@@ -111,10 +127,22 @@ export function createSynthesizer(client: LLMClient): Synthesizer {
         throw new SynthesisError('The model returned an empty answer.');
       }
       if (trailerText === null) {
-        throw new SynthesisError('The answer ended without a trailer block.');
+        throw new TrailerError(
+          'missing',
+          'The answer ended without a trailer block.',
+          answer,
+        );
       }
 
-      const trailer = parseTrailer(trailerText);
+      let trailer;
+      try {
+        trailer = parseTrailer(trailerText);
+      } catch (error) {
+        if (error instanceof SynthesisError) {
+          throw new TrailerError('invalid', error.message, answer);
+        }
+        throw error;
+      }
       const { claims, sources } = buildEvidence(trailer, flat, context.now);
 
       const allowedSnapshots =

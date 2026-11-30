@@ -133,4 +133,17 @@ describe('assistant answer', () => {
 
     expect(messagesEl.querySelector('.answer-sources')).toBeNull();
   });
+
+  it('renders citations as text and no footer when no sources arrived', () => {
+    const { view, messagesEl } = makeView();
+    const message = view.addMessage('assistant', '');
+
+    // No setSources call: this is the missing/invalid-trailer path.
+    message.appendToken('An answer with [1] but no structured sources.');
+    message.complete();
+
+    expect(messagesEl.querySelector('.answer-sources')).toBeNull();
+    expect(messagesEl.querySelector('a.citation')).toBeNull();
+    expect(messagesEl.textContent).toContain('[1]');
+  });
 });

@@ -4,6 +4,7 @@ import {
   createSynthesizer,
   parseTrailer,
   SynthesisError,
+  TrailerError,
   type SynthesisContext,
 } from '../src/synth';
 import { SYNTH_SYSTEM_PROMPT, buildSynthesisMessages } from '../src/synth/prompt';
@@ -291,6 +292,14 @@ describe('SYNTH_SYSTEM_PROMPT', () => {
       'If RECALLED MEMORY is empty, say you have no record',
     );
   });
+
+  it('ends with the forceful trailer requirement', () => {
+    expect(
+      SYNTH_SYSTEM_PROMPT.trimEnd().endsWith(
+        'CRITICAL: You MUST end your response with the <minimi_trailer> JSON block. Failure to do so will break the system.',
+      ),
+    ).toBe(true);
+  });
 });
 
 describe('buildSynthesisMessages', () => {
@@ -460,9 +469,35 @@ describe('createSynthesizer', () => {
     expect(result2.snapshot?.supersedesId).toBeNull();
   });
 
-  it('throws when the trailer is missing', async () => {
+  it('throws a TrailerError carrying the streamed answer when the trailer is missing', async () => {
     const client = new FakeLLMClient([], ['Just an answer, no trailer.']);
-    await expect(run(client)).rejects.toThrow(/trailer block/);
+
+    try {
+      await run(client);
+      throw new Error('expected the synthesizer to reject');
+    } catch (error) {
+      expect(error).toBeInstanceOf(TrailerError);
+      if (!(error instanceof TrailerError)) throw error;
+      expect(error.reason).toBe('missing');
+      expect(error.answer).toContain('Just an answer, no trailer.');
+    }
+  });
+
+  it('marks an unparseable trailer as invalid rather than missing', async () => {
+    const client = new FakeLLMClient(
+      [],
+      ['Answer text.\n<minimi_trailer>\nnot json\n</minimi_trailer>'],
+    );
+
+    try {
+      await run(client);
+      throw new Error('expected the synthesizer to reject');
+    } catch (error) {
+      expect(error).toBeInstanceOf(TrailerError);
+      if (!(error instanceof TrailerError)) throw error;
+      expect(error.reason).toBe('invalid');
+      expect(error.answer).toContain('Answer text.');
+    }
   });
 
   it('throws on an empty answer', async () => {

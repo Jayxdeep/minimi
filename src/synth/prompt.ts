@@ -52,7 +52,8 @@ Trailer rules:
 - "as_of" is the source's published date when known, otherwise null. Never guess a date.
 - "used_sources" lists every index cited in the answer.
 - "supersedes_id" may only be one of the snapshot ids listed in RECALLED MEMORY, otherwise null. Use it when this answer re-checks that observation.
-- The JSON block is data for the system, not part of the answer. Never mention it.`;
+- The JSON block is data for the system, not part of the answer. Never mention it.
+- CRITICAL: You MUST end your response with the <minimi_trailer> JSON block. Failure to do so will break the system.`;
 
 export interface SynthesisPromptInput {
   message: string;

@@ -262,9 +262,10 @@ Implementation details that matter:
   remapped together.
 - Duplicate URLs are removed across queries before streaming and synthesis, so a page that
   appears under four queries gets one citation index and one stored row.
-- No trailer, invalid JSON, or an empty answer → `error` event, and nothing is persisted —
-  not even the assistant episode. An answer with no citable claims (chat, or an honest
-  "I can't verify") persists the episode, with no snapshot.
+- No trailer or invalid trailer → `done`; the streamed answer is persisted as a plain episode
+  with no snapshot. An empty answer or a broken stream → `error` and nothing is persisted. An
+  answer with no citable claims (chat, or an honest "I can't verify") persists the episode,
+  with no snapshot.
 
 The answer uses exactly those three verdict labels when the question is temporal. Two more
 prompt rules came from live failures:
@@ -366,6 +367,7 @@ pure parser and restricts links to `http(s)`, so a hostile source cannot inject 
 | Planner timeout                | same as above                                                     |
 | Search timeout / zero results  | answer from memory only; sources marked unavailable; no snapshot  |
 | Synthesizer breaks mid-stream  | `error` frame; no assistant row, no snapshot                      |
+| Trailer missing or invalid     | `done`; assistant row kept, no snapshot, warning logged           |
 | Client disconnects             | stop; user episode kept, assistant + snapshot discarded           |
 | DB unavailable                 | `/health` reports `db: down`; `/chat` 500 before SSE starts       |
 
@@ -401,7 +403,7 @@ Date resolution is the main source of non-determinism, so it is tested separatel
 frozen clock and explicit timezone cases (including a DST boundary and a bare
 "3 November" in January).
 
-Current suite (Phase 4): 165 tests. Beyond the earlier coverage, recall is tested across
+Current suite (Phase 4): 168 tests. Beyond the earlier coverage, recall is tested across
 all four sources (window, FTS keywords, explicit re-verify ids, episode-linked snapshots),
 including exclusion of the current turn and priority-preserving caps. The eval harness
 (`tests/eval.test.ts`) seeds the Nov 19 CRM shortlist and the Nov 3 Postgres comparison,
