@@ -359,6 +359,13 @@ Answers stream as plain text for speed, then `ui.js` re-renders the accumulated 
 pure parser and restricts links to `http(s)`, so a hostile source cannot inject markup or a
 `javascript:` URL. Its tokenizer and block parser are unit-tested in Node.
 
+The visual language is a **journal**, not a chat app, because the product is about time.
+Each question reads as an entry heading and the answer as serif body text beneath it, with
+entries separated by a hairline rule and no bubbles or avatars. The header shows today's
+date and time. Paper/ink tokens with one vermilion accent, reserved for dates and
+citations; light and dark follow the system, with a toggle persisted in `localStorage`.
+System font stacks only (the CSP forbids font CDNs).
+
 ## 9. Failure ladder
 
 | Failure                        | Behaviour                                                        |

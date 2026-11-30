@@ -78,7 +78,7 @@ describe('plan card', () => {
     expect(details.open).toBe(false);
     expect(details.hasAttribute('open')).toBe(false);
     expect(details.querySelector('summary')?.textContent).toContain(
-      'View thought process',
+      'thought process',
     );
   });
 });

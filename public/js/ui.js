@@ -44,15 +44,24 @@ export function renderPlan(bubble, plan) {
 
   const summary = document.createElement('summary');
 
-  const left = element('div', 'plan-header-left');
-  const caret = element('span', 'plan-caret', '▸');
-  const title = element('span', 'plan-title', ' View thought process & plan');
+  const left = element('span', 'plan-header-left');
+  const caret = element('span', 'plan-caret', '▶');
+  const title = element('span', 'plan-title', 'thought process');
+  left.append(caret, title);
 
   const intentStr = String(plan.intent || 'unknown').toLowerCase();
   const intentBadge = element('span', `intent-badge intent-${intentStr}`, intentStr);
 
-  left.append(caret, title, intentBadge);
-  summary.append(left);
+  const searchCount = (plan.search_plan || []).length;
+  const meta = element(
+    'span',
+    'plan-meta',
+    searchCount === 0
+      ? 'no search'
+      : `${searchCount} ${searchCount === 1 ? 'search' : 'searches'}`,
+  );
+
+  summary.append(left, intentBadge, meta);
 
   const body = element('div', 'plan-content');
 
@@ -60,13 +69,13 @@ export function renderPlan(bubble, plan) {
   const refs = (plan.temporal_refs || []).map((ref) =>
     chip(`${ref.expression} → ${shortStamp(ref.resolved_range[0])}`),
   );
-  body.append(section('temporal references', refs));
+  body.append(section('time refs', refs));
 
   // Memory window
   const memoryWindow = plan.memory && plan.memory.window;
   body.append(
     section(
-      'indexed memory window',
+      'memory window',
       memoryWindow
         ? [chip(`${shortStamp(memoryWindow[0])} → ${shortStamp(memoryWindow[1])}`)]
         : [],
@@ -84,7 +93,7 @@ export function renderPlan(bubble, plan) {
   // Snapshot re-verifications
   body.append(
     section(
-      're-verify claims',
+      're-checking',
       (plan.verify_snapshot_ids || []).map((id) =>
         chip(`snapshot #${String(id).slice(0, 8)}`),
       ),
@@ -93,15 +102,12 @@ export function renderPlan(bubble, plan) {
 
   // Search queries
   const searchWrap = element('div', 'plan-section');
-  const searchHead = element('div', 'plan-sec-title', 'search queries');
+  const searchHead = element('div', 'plan-sec-title', 'searched');
   const list = element('ol', 'search-queries-list');
   const queries = plan.search_plan || [];
 
   if (queries.length === 0) {
-    const item = element('li', 'search-query-item');
-    item.textContent = 'no live search needed';
-    item.style.color = 'var(--text-faint)';
-    list.append(item);
+    list.append(element('li', 'search-query-item none', 'none needed'));
   } else {
     for (const query of queries) {
       const item = element('li', 'search-query-item');
@@ -123,12 +129,26 @@ export function renderPlan(bubble, plan) {
 
   // Raw JSON inspect
   const rawWrap = element('details', 'plan-raw-details');
-  const rawSummary = element('summary', '', 'Inspect raw planner JSON');
+  const rawSummary = element('summary', '', 'raw plan json');
   const raw = element('pre', '', JSON.stringify(plan, null, 2));
   rawWrap.append(rawSummary, raw);
 
   details.append(summary, body, rawWrap);
   bubble.append(details);
+  return details;
+}
+
+function hostOf(url) {
+  try {
+    return new URL(url).hostname.replace(/^www\./, '');
+  } catch {
+    return '';
+  }
+}
+
+/** Local HH:MM, 24h, for the header clock. */
+export function clockTime(date = new Date()) {
+  return date.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
 }
 
 /** Citation indexes used in the answer, ascending. */
@@ -159,10 +179,11 @@ function renderSources(indexes, sources) {
     link.href = source.url;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
-    link.append(
-      element('span', 'cite-num', `[${index}]`),
-      document.createTextNode(source.title),
-    );
+    const text = element('span', 'source-text');
+    text.append(element('span', 'source-title', source.title));
+    const host = hostOf(source.url);
+    if (host) text.append(element('span', 'source-host', host));
+    link.append(element('span', 'cite-num', `[${index}]`), text);
     item.append(link);
     list.append(item);
   }
@@ -209,8 +230,10 @@ export class MessageView {
     this.statusEl.classList.remove('quiet');
   }
 
+  /** The plan reads as a margin note above the answer, not after it. */
   addPlan(plan) {
-    renderPlan(this.bubble, plan);
+    const details = renderPlan(this.bubble, plan);
+    this.bubble.insertBefore(details, this.body);
   }
 
   /**
@@ -316,20 +339,9 @@ export class ChatView {
 
     const row = element('div', `msg-row ${role}`);
     const bubble = element('div', 'bubble');
-
-    let body;
-    if (role === 'assistant') {
-      const whoHeader = element('div', 'who-header');
-      const avatar = element('span', 'agent-avatar', 'm');
-      const who = element('span', 'who', 'minimi');
-      whoHeader.append(avatar, who);
-      body = element('div', 'body', text);
-      bubble.append(whoHeader, body);
-    } else {
-      const who = element('div', 'who', 'you');
-      body = element('div', 'body', text);
-      bubble.append(who, body);
-    }
+    const who = element('div', 'who', role === 'user' ? 'you' : 'minimi');
+    const body = element('div', 'body', text);
+    bubble.append(who, body);
 
     row.append(bubble);
     this.elements.messagesEl.append(row);
@@ -347,8 +359,8 @@ export class ChatView {
 
   showSession(id) {
     if (this.elements.sessionEl) {
-      this.elements.sessionEl.textContent = id.slice(0, 8);
-      this.elements.sessionEl.parentElement?.setAttribute('title', `Session ID: ${id}`);
+      this.elements.sessionEl.textContent = id.slice(0, 6);
+      this.elements.sessionEl.setAttribute('title', `Session ${id}`);
     }
   }
 
