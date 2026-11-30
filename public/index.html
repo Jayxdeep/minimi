@@ -3,42 +3,26 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="dark" />
-    <title>minimi — a chat agent that remembers</title>
+    <meta name="color-scheme" content="light dark" />
+    <title>minimi</title>
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
     <div class="app-layout">
       <header class="app-header">
         <div class="header-inner">
-          <div class="brand">
-            <span class="brand-mark" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="9"></circle>
-                <path d="M12 7v5l3 2"></path>
-              </svg>
-            </span>
-            <div class="brand-text">
-              <span class="brand-name">minimi</span>
-              <span class="brand-tag">temporal recall</span>
-            </div>
-          </div>
+          <a class="wordmark" href="/" aria-label="minimi home">minimi<span class="wordmark-dot">.</span></a>
 
-          <div class="meta-controls">
-            <div class="status-indicator" id="mode-badge" title="Streaming mode">
-              <span class="status-dot"></span>
-              <span class="mode-label" id="mode">echo</span>
-            </div>
-            <div class="session-badge" title="Active session">
-              <span class="session-label-prefix">ep</span>
-              <span id="session-label">session</span>
-            </div>
-            <button id="new-session" type="button" class="btn-ghost" title="Start a fresh conversation session">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="12" y1="5" x2="12" y2="19"></line>
-                <line x1="5" y1="12" x2="19" y2="12"></line>
+          <div class="header-right">
+            <time class="clock" id="clock" aria-label="Current date and time"></time>
+            <button id="theme-toggle" type="button" class="icon-btn" aria-label="Switch colour theme" title="Switch theme">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="12" cy="12" r="8.5"></circle>
+                <path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" stroke="none"></path>
               </svg>
-              <span>New</span>
+            </button>
+            <button id="new-session" type="button" class="text-btn" title="Start a fresh log (past logs stay in memory)">
+              new page
             </button>
           </div>
         </div>
@@ -46,59 +30,73 @@
 
       <main id="chat" class="chat-viewport">
         <div class="chat-container">
-          <div class="empty-state" id="empty">
-            <div class="empty-badge">Agent with Grounded Temporal Memory</div>
-            <h1 class="empty-title">Memory as an architectural foundation, not an afterthought.</h1>
+          <section class="empty-state" id="empty">
+            <p class="empty-date" id="today"></p>
+            <h1 class="empty-title">
+              Ask me something today.<br />
+              Ask again next week, and I’ll tell you <em>what changed.</em>
+            </h1>
             <p class="empty-desc">
-              Every turn is captured as an immutable episode. Claims are verified, timestamped, and indexed so you can ask what changed over time.
+              I search the web, answer with sources, and keep a dated note of every answer so I can check it again later.
             </p>
-            <div class="prompt-suggestions">
-              <div class="prompt-suggestions-label">Try asking</div>
-              <div class="suggestion-cards">
-                <button type="button" class="suggestion-card" data-prompt="What did I ask you on 3 November? Is your answer still correct today?">
-                  <span class="card-quote">“What did I ask you on 3 November? Is your answer still correct today?”</span>
-                  <span class="card-hint">Triggers temporal resolution & memory recall</span>
-                </button>
-                <button type="button" class="suggestion-card" data-prompt="What was the latest release date of Node.js 22? Has anything changed since last week?">
-                  <span class="card-quote">“What was the latest release date of Node.js 22? Has anything changed since last week?”</span>
-                  <span class="card-hint">Resolves time reference and drafts search plan</span>
-                </button>
-              </div>
-            </div>
-          </div>
 
-          <div id="messages" class="messages-flow"></div>
+            <div class="starters">
+              <p class="starters-label">a few places to start</p>
+              <ul class="starter-list">
+                <li>
+                  <button type="button" class="suggestion-card" data-prompt="What did I ask you on 3 November? Is your answer still correct today?">
+                    <span class="starter-text">What did I ask you on 3 November? Is your answer still correct today?</span>
+                    <span class="starter-tag">recall</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="suggestion-card" data-prompt="Last Tuesday I asked you about Postgres hosting. Has any pricing changed since then?">
+                    <span class="starter-text">Last Tuesday I asked you about Postgres hosting. Has any pricing changed since then?</span>
+                    <span class="starter-tag">change</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="suggestion-card" data-prompt="What is the latest Node.js 22 release, and when did it ship?">
+                    <span class="starter-text">What is the latest Node.js 22 release, and when did it ship?</span>
+                    <span class="starter-tag">lookup</span>
+                  </button>
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <div id="messages" class="messages-flow" aria-live="polite"></div>
         </div>
       </main>
 
       <footer class="app-footer">
         <div class="footer-inner">
-          <form id="composer" class="composer-card">
-            <textarea
-              id="input"
-              rows="1"
-              maxlength="8000"
-              placeholder="Ask anything, recall previous discussions, or check changes…"
-              autocomplete="off"
-              aria-label="Message prompt"
-            ></textarea>
-            <div class="composer-actions">
-              <button id="send" type="submit" class="send-btn" aria-label="Send message" title="Send (Enter)">
-                <span class="send-label">Send</span>
-                <svg class="send-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="22" y1="2" x2="11" y2="13"></line>
-                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          <form id="composer" class="composer">
+            <div class="composer-field">
+              <textarea
+                id="input"
+                rows="1"
+                maxlength="8000"
+                placeholder="Write a question…"
+                autocomplete="off"
+                aria-label="Your question"
+              ></textarea>
+              <button id="send" type="submit" class="send-btn" aria-label="Send" title="Send (Enter)">
+                <span class="send-label">ask</span>
+                <svg class="send-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 5v7a3 3 0 0 1-3 3H5"></path>
+                  <path d="m9 11-4 4 4 4"></path>
                 </svg>
               </button>
             </div>
           </form>
-          <div class="composer-footnote">
-            <span><kbd>Return</kbd> to send</span>
-            <span class="bullet">·</span>
-            <span><kbd>Shift</kbd> + <kbd>Return</kbd> for newline</span>
-            <span class="bullet">·</span>
-            <span class="phase-info">Phase 3: grounded answers + snapshots</span>
-          </div>
+          <p class="composer-note">
+            <span>Every answer is saved with its date</span>
+            <span class="sep">·</span>
+            <span>log <span id="session-label">—</span></span>
+            <span class="sep hide-sm">·</span>
+            <span class="hide-sm"><kbd>shift</kbd>+<kbd>enter</kbd> for a new line</span>
+          </p>
         </div>
       </footer>
     </div>

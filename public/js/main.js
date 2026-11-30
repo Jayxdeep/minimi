@@ -1,7 +1,7 @@
 import { browserTimezone, sendChat } from './api.js';
 import { getSessionId, resetSessionId } from './session.js';
 import { readSse } from './sse.js';
-import { ChatView } from './ui.js';
+import { ChatView, clockTime } from './ui.js';
 
 const inputEl = document.getElementById('input');
 const formEl = document.getElementById('composer');
@@ -11,9 +11,73 @@ const newSessionEl = document.getElementById('new-session');
 const view = new ChatView({
   messagesEl: document.getElementById('messages'),
   emptyEl: document.getElementById('empty'),
-  modeEl: document.getElementById('mode'),
+  modeEl: null,
   sessionEl: document.getElementById('session-label'),
 });
+
+/* ---- theme: follows the system until the person picks one ---- */
+
+const THEME_KEY = 'minimi-theme';
+const root = document.documentElement;
+
+try {
+  const saved = localStorage.getItem(THEME_KEY);
+  if (saved === 'light' || saved === 'dark') root.dataset.theme = saved;
+} catch {
+  /* storage unavailable: follow the system */
+}
+
+document.getElementById('theme-toggle')?.addEventListener('click', () => {
+  const current =
+    root.dataset.theme ||
+    (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  const next = current === 'dark' ? 'light' : 'dark';
+  root.dataset.theme = next;
+  try {
+    localStorage.setItem(THEME_KEY, next);
+  } catch {
+    /* non-fatal */
+  }
+});
+
+/* ---- the clock: the page always knows what time it is ---- */
+
+const clockEl = document.getElementById('clock');
+const todayEl = document.getElementById('today');
+
+function tick() {
+  const now = new Date();
+  const time = clockTime(now);
+  const date = now.toLocaleDateString('en-GB', {
+    weekday: 'short',
+    day: 'numeric',
+    month: 'short',
+  });
+
+  if (clockEl) {
+    clockEl.dateTime = now.toISOString();
+    clockEl.replaceChildren();
+    const dateSpan = document.createElement('span');
+    dateSpan.className = 'clock-date';
+    dateSpan.textContent = `${date} · `;
+    clockEl.append(dateSpan, document.createTextNode(time));
+  }
+  if (todayEl) {
+    todayEl.textContent = now.toLocaleDateString('en-GB', {
+      weekday: 'long',
+      day: 'numeric',
+      month: 'long',
+      year: 'numeric',
+    });
+  }
+}
+
+tick();
+// Align to the next minute boundary, then tick once a minute.
+setTimeout(() => {
+  tick();
+  setInterval(tick, 60_000);
+}, 60_000 - (Date.now() % 60_000) + 50);
 
 let streaming = false;
 
@@ -21,12 +85,9 @@ function setStreaming(value) {
   streaming = value;
   sendEl.disabled = value;
   inputEl.disabled = value;
+  sendEl.classList.toggle('is-busy', value);
   const labelEl = sendEl.querySelector('.send-label');
-  if (labelEl) {
-    labelEl.textContent = value ? '…' : 'Send';
-  } else {
-    sendEl.textContent = value ? '…' : 'Send';
-  }
+  if (labelEl) labelEl.textContent = value ? 'thinking' : 'ask';
   document.getElementById('chat')?.setAttribute('aria-busy', String(value));
 }
 
