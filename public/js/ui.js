@@ -46,7 +46,7 @@ export function renderPlan(bubble, plan) {
 
   const left = element('div', 'plan-header-left');
   const caret = element('span', 'plan-caret', '▸');
-  const title = element('span', 'plan-title', '🧠 View thought process & plan');
+  const title = element('span', 'plan-title', ' View thought process & plan');
 
   const intentStr = String(plan.intent || 'unknown').toLowerCase();
   const intentBadge = element('span', `intent-badge intent-${intentStr}`, intentStr);
@@ -107,7 +107,7 @@ export function renderPlan(bubble, plan) {
       const item = element('li', 'search-query-item');
       const textSpan = element('span', 'query-text', query.query);
       item.append(textSpan);
-      
+
       const metaSpan = element(
         'cite',
         'query-meta',
