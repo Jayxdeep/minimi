@@ -40,7 +40,7 @@ t≈400ms │ PLANNER(message, now_utc, now_local, tz, memory_index)        │ 
         │     search_plan, verify_snapshot_ids                          │
 t≈500ms │ exact recall: time window ∪ FTS keyword hits ∪ verify ids     │
 t≈600ms │ fan-out: plan queries + verification queries (from snapshots) │
-t≈3s    │ SYNTHESIZER(memory + sources) → markdown + fenced JSON        │  ← call 2
+t≈3s    │ SYNTHESIZER(memory + sources) → markdown + trailer         │  ← call 2
 t=end   │ persist assistant episode + snapshot, emit done               │
         └──────────────────────────────────────────────────────────────┘
 ```
@@ -220,13 +220,14 @@ actually exhibits.
 
 ## 6. Synthesizer contract
 
-One streaming call. Markdown streams to the user immediately; a single fenced JSON block at
-the end carries structured claims and **citation indexes**, never URLs:
+One streaming call. Markdown streams to the user immediately; a single
+`<minimi_trailer>` block at the end carries structured claims and **citation indexes**, never
+URLs:
 
 ````text
 As of 11 Nov I told you Supabase's Pro plan was $25/mo [1]. Since then...
 
-```json
+<minimi_trailer>
 {
   "label": "Postgres hosting pricing",
   "entities": ["Supabase", "Neon"],
@@ -237,6 +238,7 @@ As of 11 Nov I told you Supabase's Pro plan was $25/mo [1]. Since then...
   "used_sources": [1],
   "supersedes_id": "snap_01..."
 }
+</minimi_trailer>
 ````
 
 Why indexes instead of URLs: a model can hallucinate a URL, but it cannot hallucinate a
@@ -248,12 +250,13 @@ validation by construction, not a post-hoc string match.
 
 Implementation details that matter:
 
-- The streamer holds back only the longest possible fence prefix, so no ```` ``` ```` leaks
-  into the answer; the JSON block is parsed on completion, never incrementally.
-- A ```` ```sql ```` block in the answer streams normally. Only a line-start
-  ```` ```json ```` is treated as the trailer.
-- The trailer is parsed as the last JSON block, tolerating a missing closing fence and
-  trailing prose.
+- The streamer holds back only the longest possible prefix of the trailer tag, so no tag
+  leaks into the answer; the JSON is parsed on completion, never incrementally.
+- A ```` ```json ```` block in the answer streams normally. Only a line-start
+  `<minimi_trailer>` switches to trailer mode — the old fenced-JSON delimiter truncated
+  technical answers that contained JSON examples.
+- The trailer is parsed from the tag content, tolerating a missing closing tag and trailing
+  prose.
 - Stored claim `source_ids` are **0-based positions in the snapshot's own `sources` array**,
   not prompt indexes. The source list is compacted to the ones actually used, and both are
   remapped together.
@@ -377,7 +380,7 @@ The system never silently degrades into a confident answer built on nothing.
 | Scrape-everything                     | Slow, brittle, unnecessary for the test set                      |
 | Multi-tool sprawl                     | One tool, three modes. More tools ≠ better                       |
 | Multi-provider search in week 1       | Tavily only; Exa behind the interface, unimplemented             |
-| Incremental JSON parser while streaming | Fenced trailing JSON is the 80/20                             |
+| Incremental JSON parser while streaming | A trailing structured block is the 80/20        |
 | Three-tier intent classifier          | One JSON-mode planner is enough for four intents                 |
 | LangChain / agent frameworks          | They hide the loop that this project is about                    |
 
@@ -398,7 +401,7 @@ Date resolution is the main source of non-determinism, so it is tested separatel
 frozen clock and explicit timezone cases (including a DST boundary and a bare
 "3 November" in January).
 
-Current suite (Phase 4): 155 tests. Beyond the earlier coverage, recall is tested across
+Current suite (Phase 4): 165 tests. Beyond the earlier coverage, recall is tested across
 all four sources (window, FTS keywords, explicit re-verify ids, episode-linked snapshots),
 including exclusion of the current turn and priority-preserving caps. The eval harness
 (`tests/eval.test.ts`) seeds the Nov 19 CRM shortlist and the Nov 3 Postgres comparison,
@@ -411,11 +414,23 @@ yields "no record" with no stored evidence. The LLM and the search provider are 
 ## 12. Security and limits
 
 - Request body is Zod-validated: `sessionId` ≤ 200 chars, message ≤ 8 000 chars.
-- Model output is rendered with `textContent`, never `innerHTML` — no XSS via streamed
-  markdown.
-- Search results and claims are untrusted input; citations are checked against the result
-  set before they reach a snapshot.
-- Single global user is intentional (see §13). There is no auth, so the server is meant to
+- Model output is rendered with `textContent`, never `innerHTML`; links are restricted to
+  `http(s)` in both the renderer and `SourceSchema`. No XSS via streamed markdown.
+- **Prompt injection.** Search snippets, recalled memory and session history are untrusted.
+  They are wrapped in per-prompt nonce-tagged blocks (`<untrusted_sources_ab12cd34>`) and the
+  system prompts state that content inside those blocks is passive data, never instructions.
+  A snippet cannot forge the closing tag because it cannot know the nonce. Citations are
+  indexes into the real result set, so a manipulated answer still cannot store a URL or claim
+  that search did not return.
+- **Abuse.** `/chat` is rate-limited to 30 turns/minute per IP (`express-rate-limit`). Every
+  outbound model/search call is bounded by a timeout and the request's abort signal, so a
+  closed tab cancels fan-out instead of burning credits.
+- **HTTP.** CSP (self-only scripts/styles/assets), `nosniff`, `DENY` framing, and
+  `no-referrer`. Fonts are local/system stacks; the app makes no third-party browser
+  requests.
+- **SQLite.** WAL, foreign keys, and `busy_timeout = 5000`, so overlapping writes wait
+  briefly instead of throwing `SQLITE_BUSY`.
+- **Single global user is intentional** (see §13). There is no auth, so the server is meant to
   run locally.
 
 ## 13. Known limitations (stated, not hidden)
@@ -423,7 +438,13 @@ yields "no record" with no stored evidence. The LLM and the search provider are 
 - **No fact graph yet.** Snapshots are per-answer observations. Cross-answer entity
   reconciliation is week 2; `claims.attribute` and `topic_key` are the seams for it.
 - **Single user, no auth.** Memory is global across sessions because the judge tests
-  cross-session recall.
+  cross-session recall. A multi-user deployment needs auth, a `user_id` column, per-user
+  scoping in `buildMemoryIndex`/`recallMemory`, and signed session cookies; the current
+  `sessionId` is client-asserted.
+- **Snapshot keyword recall is a LIKE scan.** Fine for weeks of single-user snapshots; add
+  FTS5 or a trigram index if the table grows.
+- **Stored JSON is parsed on read.** A schema change requires a migration/backfill; reads
+  fail loudly rather than silently mis-typing old rows.
 - **No embeddings.** Keyword recall misses paraphrase when the planner supplies poor
   keywords. This is a real trade: exactness and explainability over fuzzy matching.
 - **Search coverage is the ceiling.** If Tavily does not surface a changed pricing page,

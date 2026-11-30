@@ -44,7 +44,7 @@ data: {"type":"token","text":"Supabase Pro is "}
 data: {"type":"done"}
 ```
 
-The fenced JSON trailer the model uses for claims/sources is stripped before it reaches the
+The structured trailer the model uses for claims/sources is stripped before it reaches the
 browser. If it is invalid, the turn ends with `error` and **nothing is persisted** — not even
 the streamed answer.
 
@@ -82,7 +82,7 @@ browser ──POST /chat──▶ express
                           ├─ planner (one JSON call) → intent, date ranges, keywords,
                           │                             search plan, verify ids
                           ├─ exact recall + deterministic search fan-out (≤ 6, parallel)
-                          ├─ synthesizer → streamed markdown + fenced JSON trailer
+                          ├─ synthesizer → streamed markdown + trailer
                           └─ persist episode + snapshot in one transaction, emit done
 ```
 
@@ -131,7 +131,7 @@ src/
     index.ts       parse → validate (Zod) → sanitize, one bounded retry
   synth/
     prompt.ts      answer prompt + numbered sources + verdict + trailer contract
-    fence.ts       streaming splitter (answer now, JSON trailer withheld)
+    fence.ts       streaming splitter (answer now, <minimi_trailer> withheld)
     sources.ts     citation indexes → real URLs, evidence remapping
     index.ts       stream, parse trailer, build claims/sources
   recall/
@@ -158,7 +158,7 @@ public/
     markdown.js    small safe renderer (parsers unit-tested)
     url.js         http(s)-only URL helpers
     session.js     session id persistence
-tests/             155 tests, all offline
+tests/             165 tests, all offline
 data/              SQLite lives here (gitignored)
 ```
 
@@ -174,14 +174,27 @@ The suite covers migration idempotency, schema shape, time-range boundaries, key
 recall, snapshot round-trips, foreign-key enforcement, SSE framing (including byte-split
 frames and multi-byte characters), disconnect safety, exact echo reconstruction,
 memory-index construction, planner parsing/sanitisation, the single schema retry, Tavily
-request mapping, fan-out caps, failure isolation, URL dedupe, fence splitting, trailer
+request mapping, fan-out caps, failure isolation, URL dedupe, trailer splitting, trailer
 parsing, citation remapping, atomic episode + snapshot writes including rollback,
 deterministic recall (window, keywords, re-verify, episode links, capping), and the eval
 harness: the three canonical queries run end-to-end against seeded snapshots, plus the
 pasted-text and missing-memory cases. The LLM and the network are faked, so `npm test`
 never leaves the machine.
 
+## Security & deployment
+
+- `/chat` is rate-limited (30 turns/minute per IP) and every model/search call is aborted when
+  the browser disconnects.
+- Responses set CSP, `nosniff`, `DENY` framing, and `no-referrer`; the UI loads no third-party
+  fonts or scripts.
+- Search snippets and recalled memory are injected only inside per-prompt nonce-tagged
+  `<untrusted_*>` blocks, which the prompts treat as data, never instructions.
+- Source URLs are restricted to `http(s)` at the schema boundary and again in the renderer.
+- **Single-user only.** Memory is global across sessions and `sessionId` is client-asserted.
+  Do not expose this server publicly without auth, per-user scoping, signed session cookies,
+  and TLS.
+
 ## Design
 
-Read [DESIGN.md](DESIGN.md). The short version: **AI for judgment, code for state.** Two
-model calls per turn (one so far), everything else deterministic.
+Read [DESIGN.md](DESIGN.md). The short version: **AI for judgment, code for state.** Exactly
+two model calls per turn — planner, then synthesizer — and everything else deterministic.
