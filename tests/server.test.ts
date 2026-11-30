@@ -118,6 +118,22 @@ describe('static app', () => {
     expect(scripts[0]).toContain('type="module"');
   });
 
+  it('sets security headers and does not load third-party fonts', async () => {
+    const response = await request(app).get('/');
+
+    expect(response.headers['x-content-type-options']).toBe('nosniff');
+    expect(response.headers['x-frame-options']).toBe('DENY');
+    expect(response.headers['referrer-policy']).toBe('no-referrer');
+    expect(response.headers['content-security-policy']).toContain(
+      "default-src 'self'",
+    );
+    expect(response.headers['content-security-policy']).toContain(
+      "script-src 'self'",
+    );
+    expect(response.text).not.toContain('fonts.googleapis.com');
+    expect(response.text).not.toContain('fonts.gstatic.com');
+  });
+
   it('404s on unknown routes', async () => {
     const response = await request(app).get('/nope');
     expect(response.status).toBe(404);
@@ -195,6 +211,23 @@ describe('POST /chat', () => {
 
     expect(sessions?.count).toBe(1);
     expect(db.countMessages('s-reuse')).toBe(4);
+  });
+
+  it('rate limits repeated turns', async () => {
+    const limited = createApp(db, {
+      chunkDelayMs: 0,
+      rateLimit: { windowMs: 60_000, limit: 2 },
+    });
+    const body = { sessionId: 'rate-limit', message: 'hello' };
+
+    const first = await collectSseFrom(limited, body);
+    const second = await collectSseFrom(limited, body);
+    expect(first.status).toBe(200);
+    expect(second.status).toBe(200);
+
+    const third = await request(limited).post('/chat').send(body);
+    expect(third.status).toBe(429);
+    expect(third.body.error).toBe('rate_limited');
   });
 
   it('does not persist an assistant row when the client disconnects', async () => {

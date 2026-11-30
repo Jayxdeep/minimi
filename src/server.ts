@@ -1,6 +1,7 @@
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import express, { type Express } from 'express';
+import rateLimit from 'express-rate-limit';
 import { config } from './config';
 import { createDb, type Db } from './db';
 import { DeepSeekClient } from './llm/deepseek';
@@ -23,14 +24,59 @@ export interface AppOptions {
   searchProvider?: SearchProvider | null;
   synthesizer?: Synthesizer | null;
   now?: () => Date;
+  /** false disables the limiter in tests; numbers tune it. */
+  rateLimit?: { windowMs?: number; limit?: number } | false;
 }
+
+const SECURITY_HEADERS: Record<string, string> = {
+  'X-Content-Type-Options': 'nosniff',
+  'X-Frame-Options': 'DENY',
+  'Referrer-Policy': 'no-referrer',
+  'Content-Security-Policy': [
+    "default-src 'self'",
+    "script-src 'self'",
+    "style-src 'self' 'unsafe-inline'",
+    "img-src 'self' data:",
+    "font-src 'self'",
+    "connect-src 'self'",
+    "base-uri 'none'",
+    "frame-ancestors 'none'",
+    "form-action 'self'",
+    "object-src 'none'",
+  ].join('; '),
+};
 
 export function createApp(db: Db, options: AppOptions = {}): Express {
   const app = express();
 
   app.disable('x-powered-by');
+  app.use((_req, res, next) => {
+    for (const [name, value] of Object.entries(SECURITY_HEADERS)) {
+      res.setHeader(name, value);
+    }
+    next();
+  });
   app.use(express.json({ limit: '1mb' }));
   app.use(express.static(PUBLIC_DIR, { extensions: ['html'] }));
+
+  if (options.rateLimit !== false) {
+    app.use(
+      '/chat',
+      rateLimit({
+        windowMs: options.rateLimit?.windowMs ?? 60_000,
+        limit: options.rateLimit?.limit ?? 30,
+        standardHeaders: 'draft-8',
+        legacyHeaders: false,
+        handler: (_req, res) => {
+          res.status(429).json({
+            ok: false,
+            error: 'rate_limited',
+            message: 'Too many turns. Try again shortly.',
+          });
+        },
+      }),
+    );
+  }
 
   app.get('/health', (_req, res) => {
     const up = db.ping();
