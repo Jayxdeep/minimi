@@ -2,7 +2,7 @@ import type { LLMClient } from '../llm/types';
 import type { Recall } from '../recall';
 import type { SearchGroup } from '../search/types';
 import type { Message, PlannerOutput } from '../types';
-import { AnswerSplitter } from './fence';
+import { AnswerSplitter, TRAILER_CLOSE } from './fence';
 import { buildSynthesisMessages } from './prompt';
 import { buildEvidence, flattenSources } from './sources';
 import {
@@ -50,9 +50,9 @@ export interface Synthesizer {
   ): Promise<SynthesisResult>;
 }
 
-/** Parse the fenced block, tolerating a missing closing fence or trailing prose. */
+/** Parse the trailer block, tolerating a missing closing tag or trailing prose. */
 export function parseTrailer(raw: string): SynthesisTrailer {
-  const closing = raw.indexOf('```');
+  const closing = raw.indexOf(TRAILER_CLOSE);
   const jsonText = (closing === -1 ? raw : raw.slice(0, closing)).trim();
 
   if (jsonText.length === 0) {
@@ -111,7 +111,7 @@ export function createSynthesizer(client: LLMClient): Synthesizer {
         throw new SynthesisError('The model returned an empty answer.');
       }
       if (trailerText === null) {
-        throw new SynthesisError('The answer ended without a JSON trailer.');
+        throw new SynthesisError('The answer ended without a trailer block.');
       }
 
       const trailer = parseTrailer(trailerText);

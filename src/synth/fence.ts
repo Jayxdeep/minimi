@@ -1,31 +1,33 @@
 /**
  * Splits a streamed synthesis into (a) answer markdown that is safe to show and
- * (b) the trailing fenced JSON trailer that must never reach the UI.
+ * (b) the trailing structured trailer that must never reach the UI.
  *
- * The only hard part is not leaking a partial fence: a chunk can end with
- * "````" or "```js" and the next chunk finishes the fence. So a possible
- * fence line is held back until it is resolved one way or the other.
+ * The trailer uses a unique tag rather than a ```json fence, because a technical
+ * answer can legitimately contain a JSON code example. Hiding from the first
+ * fence used to throw away the rest of the answer.
  */
 
-const FENCE_TOKEN = '```json';
-const OPENER = /^[ \t]*```json[ \t]*\r?\n/im;
+export const TRAILER_OPEN = '<minimi_trailer>';
+export const TRAILER_CLOSE = '</minimi_trailer>';
 
-/** Is this tail a prefix of a fence opener line? */
-export function looksLikePartialFence(tail: string): boolean {
+const OPENER = /^[ \t]*<minimi_trailer>[ \t]*\r?\n/im;
+
+/** Is this tail a prefix of the trailer opener? */
+export function looksLikePartialTrailer(tail: string): boolean {
   if (tail.length === 0) return false;
 
   const withoutLeading = tail.replace(/^[ \t]+/, '');
   const core = withoutLeading.trimEnd();
-  if (core.length === 0 || core.length > FENCE_TOKEN.length) return false;
+  if (core.length === 0 || core.length > TRAILER_OPEN.length) return false;
 
-  return FENCE_TOKEN.startsWith(core.toLowerCase());
+  return TRAILER_OPEN.startsWith(core.toLowerCase());
 }
 
 export interface SplitResult {
   answer: string;
   /** Text still in answer mode at finish time (must be emitted). */
   remainder: string;
-  /** Raw text after the opener line, including the closing fence. */
+  /** Raw text after the opener line, including the closing tag. */
   trailerText: string | null;
 }
 
@@ -54,7 +56,9 @@ export class AnswerSplitter {
 
     const lineStart = this.buffer.lastIndexOf('\n') + 1;
     const tail = this.buffer.slice(lineStart);
-    const cutoff = looksLikePartialFence(tail) ? lineStart : this.buffer.length;
+    const cutoff = looksLikePartialTrailer(tail)
+      ? lineStart
+      : this.buffer.length;
 
     const out = this.buffer.slice(0, cutoff);
     this.buffer = this.buffer.slice(cutoff);

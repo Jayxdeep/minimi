@@ -296,6 +296,21 @@ describe('planner: pasted text', () => {
     expect(system).toContain('search_plan to []');
     expect(system).toContain('memory.window to null');
   });
+
+  it('wraps the memory index in a nonce boundary and treats it as data', async () => {
+    const llm = new FakeLLMClient([plannerJson()]);
+    await createPlanner(llm).plan(
+      'what did we discuss?',
+      context({ memoryIndex: [SNAPSHOT_ENTRY] }),
+    );
+
+    const system = llm.calls[0]?.messages[0]?.content ?? '';
+    const user = llm.calls[0]?.messages[1]?.content ?? '';
+
+    expect(system).toContain('data from past turns');
+    expect(user).toMatch(/<untrusted_memory_[0-9a-f]{8}>/);
+    expect(user).toMatch(/<\/untrusted_memory_[0-9a-f]{8}>/);
+  });
 });
 
 describe('degradedPlan', () => {

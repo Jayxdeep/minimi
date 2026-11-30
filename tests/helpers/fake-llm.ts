@@ -94,10 +94,10 @@ export function plannerJson(overrides: Partial<PlannerOutput> = {}): string {
   });
 }
 
-/** A complete synthesizer response: markdown answer + fenced trailer. */
+/** A complete synthesizer response: markdown answer + structured trailer. */
 export function synthesisText(
   answer: string,
   trailer: Record<string, unknown>,
 ): string {
-  return `${answer}\n\n\`\`\`json\n${JSON.stringify(trailer, null, 2)}\n\`\`\`\n`;
+  return `${answer}\n\n<minimi_trailer>\n${JSON.stringify(trailer, null, 2)}\n</minimi_trailer>\n`;
 }
