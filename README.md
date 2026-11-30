@@ -66,7 +66,7 @@ Everything the app reads is declared in [`.env.example`](.env.example):
 | `DEEPSEEK_BASE_URL`      | no       | `https://api.deepseek.com` | Swap provider on outage       |
 | `DEEPSEEK_MODEL`         | no       | `deepseek-chat` | Model id                                 |
 | `LLM_TIMEOUT_MS`         | no       | `60000`         | Per-request timeout                      |
-| `TAVILY_API_KEY`         | Phase 2+ | —               | Web search; empty = explicit stub        |
+| `TAVILY_API_KEY`         | no       | —               | Web search; empty = explicit stub        |
 | `PORT`                   | no       | `3000`          | HTTP port                                |
 | `DB_PATH`                | no       | `./data/agent.db` | SQLite file (parent dir auto-created)  |
 | `STREAM_TOKEN_DELAY_MS`  | no       | `30`            | Echo chunk delay; `0` in tests           |
