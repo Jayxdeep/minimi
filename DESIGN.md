@@ -413,6 +413,32 @@ snapshot supersedes the seeded one, pasted text produces no search, and an empty
 yields "no record" with no stored evidence. The LLM and the search provider are fakes;
 `npm test` never touches the network.
 
+### Live eval results
+
+Run [`2026-11-30T09-28-58-619Z`](../evals/runs/2026-11-30T09-28-58-619Z) — real
+`deepseek-chat` + Tavily, clock injected at `2026-11-26T12:00Z`, seeded with the Nov 19 CRM
+and Nov 3 Postgres snapshots. All three turns completed with no errors, in 7.6–9.7 s each,
+and wrote one new snapshot per turn.
+
+| Query | Live result | Snapshot |
+| --- | --- | --- |
+| CRM shortlist since Monday | Mostly couldn't verify. Found one real launch (Salesforce × Microsoft Copilotforce, 19 Nov); no confirmed price changes for the five tools. | 2 claims / 6 sources |
+| What did I ask on 3 November? | Quoted the Nov 3 ask. Supabase held at $25/mo; the stored Neon "Scale $19/mo" was not supported by current usage-based pricing. | 3 claims / 10 sources |
+| Last Tuesday, Postgres | No contradicting source found; both stored figures were upheld. | 2 claims / 9 sources |
+
+Two honest observations from the transcripts:
+
+- The live model uses the verdict **concepts** but not always the exact bold labels: the CRM
+  answer used "Mostly couldn't verify" plus a per-tool table, and the Nov 3 answer used
+  "partly changed". The scripted eval enforces the labelled contract; the live run is
+  evidence of content, not formatting.
+- Prose dates can drift: the third answer calls its baseline the "17 Nov snapshot" because
+  the planner read "last Tuesday" as 17 Nov; the stored observations are 26 Nov (latest) and
+  3 Nov (original). Stored `observed_at`/`as_of` values are authoritative.
+
+The runner never writes API keys. Transcripts are committed as evidence; they are not test
+fixtures, so CI stays offline and free.
+
 ## 12. Security and limits
 
 - Request body is Zod-validated: `sessionId` ≤ 200 chars, message ≤ 8 000 chars.
@@ -435,7 +461,10 @@ yields "no record" with no stored evidence. The LLM and the search provider are 
 - **Single global user is intentional** (see §13). There is no auth, so the server is meant to
   run locally.
 
-## 13. Known limitations (stated, not hidden)
+## 13. Deliberately not fixed (and why)
+
+These are scope decisions, not oversights. Each one is defensible for a
+single-user, local-first submission; each one has a clear upgrade path.
 
 - **No fact graph yet.** Snapshots are per-answer observations. Cross-answer entity
   reconciliation is week 2; `claims.attribute` and `topic_key` are the seams for it.
@@ -451,6 +480,14 @@ yields "no record" with no stored evidence. The LLM and the search provider are 
   keywords. This is a real trade: exactness and explainability over fuzzy matching.
 - **Search coverage is the ceiling.** If Tavily does not surface a changed pricing page,
   the honest answer is "no evidence", not "unchanged".
+- **The rate limiter is in-process.** Correct for one Node process; a multi-instance
+  deployment needs a shared store (Redis, etc.).
+- **Live model calls are not in `npm test`.** CI must stay deterministic and free. The
+  canonical queries have scripted fixtures in `tests/eval.test.ts`; `npm run eval` produces
+  the real-model evidence under `evals/runs/`.
+- **Live prose is not schema-constrained.** The model sometimes uses "partly changed" or a
+  table instead of the exact bold labels, and can paraphrase an observation date. Stored
+  timestamps remain authoritative; the deterministic evals enforce the labelled contract.
 - **One model, two prompts.** `deepseek-chat` only; `deepseek-reasoner` cannot do JSON mode
   or tool calls, and two prompts are easier to reason about than a router.
 
@@ -467,4 +504,4 @@ yields "no record" with no stored evidence. The LLM and the search provider are 
 | 2     | Tavily provider (mode/`since` mapping, offline stub), parallel fan-out (≤ 6, failure-isolated), `searching`/`search_results` SSE, Web Results card | Synthesis; recall merge moves to Phase 4 |
 | 3     | Synthesizer streaming, fence splitter, index-based citations, duplicate-URL collapse, snapshot + episode in one `raw.transaction(fn).immediate()` | Cross-turn recall/verification wiring |
 | 4     | Deterministic recall (window + keywords + re-verify + episode links), full claims into the synthesizer, Changed/Unchanged/Couldn't verify verdicts, pasted-text clamp, `tests/eval.test.ts` for the canonical queries + missing memory | Live eval runner, design polish |
-| 5     | Offline fixture evals, live eval runner, design polish                  | —                                       |
+| 5     | Live eval runner (`npm run eval`), committed real-model transcripts for the three canonical queries, final docs, security hardening | — |

@@ -7,13 +7,11 @@ Every turn is stored as an immutable episode. Every answer with verifiable claim
 stored as a timestamped observation. When you come back later and ask *"is that still
 true?"*, the agent can show you what it said, what it saw, and what has moved since.
 
-> **Status: Phase 4 of 5.** Recall, change detection and the eval harness are in place:
-> the planner's window, keyword hits, re-verify ids and linked snapshots are loaded
-> deterministically and given to the synthesizer with full claim values and sources.
-> Change answers use **Changed / Unchanged / Couldn't verify**, and an empty memory
-> produces "no record", not a guess. Phase 5 is eval polish and docs. Without a
-> `DEEPSEEK_API_KEY` the server falls back to echo mode; without `TAVILY_API_KEY` search
-> returns an explicit stub. See [Phase log](DESIGN.md#phase-log).
+> **Status: Complete.** Planner → deterministic recall → parallel Tavily search →
+> streamed, cited answer → atomic episode + snapshot. Change answers use
+> **Changed / Unchanged / Couldn't verify**, and missing memory is never invented.
+> The offline suite is deterministic; real-model transcripts live in
+> [`evals/runs/`](evals/runs/). See the [Phase log](DESIGN.md#phase-log).
 
 ---
 
@@ -181,6 +179,33 @@ deterministic recall (window, keywords, re-verify, episode links, capping), and 
 harness: the three canonical queries run end-to-end against seeded snapshots, plus the
 pasted-text and missing-memory cases. The LLM and the network are faked, so `npm test`
 never leaves the machine.
+
+## Live eval
+
+The offline suite is deterministic. Real-model evidence is a separate, opt-in run:
+
+```bash
+npm run eval   # needs DEEPSEEK_API_KEY and TAVILY_API_KEY
+```
+
+It seeds the Nov 19 CRM shortlist and the Nov 3 Postgres comparison, injects
+`2026-11-26T12:00:00.000Z` as the clock so the relative dates resolve to those snapshots,
+runs the three canonical queries through the real planner, Tavily and synthesizer, and
+writes `*.md`, `events.jsonl` and `run.json` to `evals/runs/<timestamp>/`.
+
+Latest run: [`2026-11-30T09-28-58-619Z`](evals/runs/2026-11-30T09-28-58-619Z) — 3/3 turns
+completed, no errors, 7.6–9.7 s per turn, one snapshot written per turn.
+
+| Query | What the live run produced |
+| --- | --- |
+| CRM shortlist since Monday | Mostly couldn't verify; one real launch found (Salesforce × Microsoft Copilotforce, 19 Nov); no confirmed price changes |
+| What did I ask on 3 November? | Quoted the Nov 3 ask; Supabase held at $25/mo; Neon's stored $19 "Scale" figure was not supported by current usage-based pricing |
+| Last Tuesday, Postgres | No change observed against the latest snapshot; both stored figures were upheld |
+
+The live model uses the verdict **concepts** but does not always reproduce the exact bold
+labels the prompt requests (it used a per-tool table and "partly changed"). The deterministic
+evals enforce the labelled contract; the transcripts are evidence of content, not formatting.
+Stored timestamps remain authoritative when prose dates drift.
 
 ## Security & deployment
 
