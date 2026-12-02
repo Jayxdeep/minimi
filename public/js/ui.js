@@ -50,7 +50,17 @@ export function renderPlan(bubble, plan) {
   left.append(caret, title);
 
   const intentStr = String(plan.intent || 'unknown').toLowerCase();
-  const intentBadge = element('span', `intent-badge intent-${intentStr}`, intentStr);
+  const intentLabels = {
+    recall: 'checked past answers',
+    change: 'compared with before',
+    lookup: 'searched the web',
+    chat: 'answered directly',
+  };
+  const intentBadge = element(
+    'span',
+    `intent-badge intent-${intentStr}`,
+    intentLabels[intentStr] || intentStr,
+  );
 
   const searchCount = (plan.search_plan || []).length;
   const meta = element(
@@ -69,13 +79,13 @@ export function renderPlan(bubble, plan) {
   const refs = (plan.temporal_refs || []).map((ref) =>
     chip(`${ref.expression} → ${shortStamp(ref.resolved_range[0])}`),
   );
-  body.append(section('time refs', refs));
+  body.append(section('dates', refs));
 
   // Memory window
   const memoryWindow = plan.memory && plan.memory.window;
   body.append(
     section(
-      'memory window',
+      'looked back over',
       memoryWindow
         ? [chip(`${shortStamp(memoryWindow[0])} → ${shortStamp(memoryWindow[1])}`)]
         : [],
@@ -85,18 +95,17 @@ export function renderPlan(bubble, plan) {
   // Recall keywords
   body.append(
     section(
-      'recall keywords',
+      'looked for',
       ((plan.memory && plan.memory.keywords) || []).map((k) => chip(k)),
     ),
   );
 
-  // Snapshot re-verifications
+  // Earlier answers being re-checked
+  const recheck = (plan.verify_snapshot_ids || []).length;
   body.append(
     section(
       're-checking',
-      (plan.verify_snapshot_ids || []).map((id) =>
-        chip(`snapshot #${String(id).slice(0, 8)}`),
-      ),
+      recheck ? [chip(`${recheck} earlier ${recheck === 1 ? 'answer' : 'answers'}`)] : [],
     ),
   );
 
@@ -127,13 +136,7 @@ export function renderPlan(bubble, plan) {
   searchWrap.append(searchHead, list);
   body.append(searchWrap);
 
-  // Raw JSON inspect
-  const rawWrap = element('details', 'plan-raw-details');
-  const rawSummary = element('summary', '', 'raw plan json');
-  const raw = element('pre', '', JSON.stringify(plan, null, 2));
-  rawWrap.append(rawSummary, raw);
-
-  details.append(summary, body, rawWrap);
+  details.append(summary, body);
   bubble.append(details);
   return details;
 }
@@ -323,9 +326,7 @@ export class ChatView {
   /**
    * @param {{
    *   messagesEl: HTMLElement,
-   *   emptyEl: HTMLElement,
-   *   modeEl: HTMLElement,
-   *   sessionEl: HTMLElement
+   *   emptyEl: HTMLElement
    * }} elements
    */
   constructor(elements) {
@@ -348,20 +349,6 @@ export class ChatView {
     this.scrollToBottom();
 
     return new MessageView(row, bubble, body);
-  }
-
-  setMode(mode) {
-    if (this.elements.modeEl) {
-      this.elements.modeEl.textContent = mode;
-      this.elements.modeEl.parentElement?.setAttribute('title', `Streaming mode: ${mode}`);
-    }
-  }
-
-  showSession(id) {
-    if (this.elements.sessionEl) {
-      this.elements.sessionEl.textContent = id.slice(0, 6);
-      this.elements.sessionEl.setAttribute('title', `Session ${id}`);
-    }
   }
 
   clear() {

@@ -748,39 +748,6 @@ pre {
   color: var(--ink-4);
 }
 
-.plan-raw-details {
-  margin: 2px 0 0 16px;
-}
-
-.plan-raw-details > summary {
-  list-style: none;
-  display: inline-block;
-  cursor: pointer;
-  font-family: var(--mono);
-  font-size: 10.5px;
-  color: var(--ink-4);
-}
-
-.plan-raw-details > summary::-webkit-details-marker {
-  display: none;
-}
-
-.plan-raw-details > summary:hover {
-  color: var(--ink-2);
-}
-
-.plan-raw-details pre {
-  margin: 8px 0 0;
-  padding: 12px 14px;
-  background: var(--paper-sunk);
-  border-radius: 4px;
-  font-size: 11px;
-  line-height: 1.5;
-  color: var(--ink-2);
-  overflow: auto;
-  max-height: 240px;
-}
-
 /* --------------------------------------------------------------------------
    Citations & sources (footnotes)
    -------------------------------------------------------------------------- */
@@ -973,10 +940,6 @@ pre {
 
 .composer-note .sep {
   opacity: 0.6;
-}
-
-#session-label {
-  color: var(--ink-3);
 }
 
 .composer-note kbd {
