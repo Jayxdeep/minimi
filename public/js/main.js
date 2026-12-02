@@ -11,8 +11,6 @@ const newSessionEl = document.getElementById('new-session');
 const view = new ChatView({
   messagesEl: document.getElementById('messages'),
   emptyEl: document.getElementById('empty'),
-  modeEl: null,
-  sessionEl: document.getElementById('session-label'),
 });
 
 /* ---- theme: follows the system until the person picks one ---- */
@@ -120,7 +118,6 @@ async function runTurn(text) {
 
         case 'plan':
           target.addPlan(event.plan);
-          view.setMode('planner');
           view.scrollToBottom();
           break;
 
@@ -134,7 +131,6 @@ async function runTurn(text) {
 
         case 'search_results':
           target.setSources(event.data || []);
-          view.setMode('search');
           view.scrollToBottom();
           break;
 
@@ -187,7 +183,7 @@ inputEl.addEventListener('input', autoGrow);
 newSessionEl.addEventListener('click', () => {
   if (streaming) return;
   view.clear();
-  view.showSession(resetSessionId());
+  resetSessionId();
   inputEl.focus();
 });
 
@@ -204,5 +200,4 @@ document.querySelectorAll('.suggestion-card').forEach((card) => {
   });
 });
 
-view.showSession(getSessionId());
 inputEl.focus();
